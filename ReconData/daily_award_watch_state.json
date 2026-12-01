@@ -1,105 +1,35 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-12-01",
   "events": {
-    "ACN|FA873426DR005": {
-      "award_amount": 0.0,
-      "award_id": "FA873426DR005",
-      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
-      "description": "INDEFINITE DELIVERY INDEFINITE QUANTITY (IDIQ) WITH THREE (3) YEAR ORDERING PERIOD CONTRACT FOR UDACITY USER LICENSES FOR DIGITAL UNIVERSITY",
-      "detected_date": "2026-11-27",
-      "fingerprint": "ACN|FA873426DR005|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2026-06-01|",
-      "potential_amount": null,
-      "ticker": "ACN"
-    },
-    "BAH|80TECH22DA002": {
-      "award_amount": 269697111.93,
-      "award_id": "80TECH22DA002",
-      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
-      "description": "THE PURPOSE OF THIS CONTRACT IS TO ACQUIRE CYBERSECURITY AND PRIVACY ENTERPRISE SOLUTIONS AND SERVICES AND RELATED SERVICES FOR THE OFFICE OF CHIEF INFORMATION OFFICER.",
-      "detected_date": "2026-11-27",
-      "fingerprint": "BAH|80TECH22DA002|269697111.93|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2022-05-31|",
-      "potential_amount": null,
-      "ticker": "BAH"
-    },
-    "HON|47PM0721F0093": {
-      "award_amount": 69230503.56,
-      "award_id": "47PM0721F0093",
-      "award_type": "DELIVERY ORDER",
-      "description": "NEW CONTRACT NUMBER FOR FINANCIAL SYSTEMS PURPOSES ONLY.  ORIGINAL CONTRACT TERMS AND CONDITIONS REMAIN UNCHANGED.",
-      "detected_date": "2026-11-27",
-      "fingerprint": "HON|47PM0721F0093|69230503.56|None|DELIVERY ORDER||2021-04-01|2029-03-31",
-      "potential_amount": null,
-      "ticker": "HON"
-    },
-    "HON|47PM0721F0110": {
-      "award_amount": 323032990.18,
-      "award_id": "47PM0721F0110",
-      "award_type": "DELIVERY ORDER",
-      "description": "NEW CONTRACT AWARD DOCUMENT TO MAKE THE CURRENT CONTRACT INTERFACEABLE WITH PEGASYS ONLY.",
-      "detected_date": "2026-11-27",
-      "fingerprint": "HON|47PM0721F0110|323032990.18|None|DELIVERY ORDER||2021-04-01|2034-12-31",
-      "potential_amount": null,
-      "ticker": "HON"
-    },
-    "IBM|15BNAS21FRCA00031": {
-      "award_amount": 52723853.72,
-      "award_id": "15BNAS21FRCA00031",
-      "award_type": "DELIVERY ORDER",
-      "description": "SENTRY MODERNIZATION AND CLOUD MIGRATION",
-      "detected_date": "2026-11-27",
-      "fingerprint": "IBM|15BNAS21FRCA00031|52723853.72|None|DELIVERY ORDER||2021-09-24|2027-09-30",
-      "potential_amount": null,
-      "ticker": "IBM"
-    },
-    "LDOS|693KA921D00008": {
-      "award_amount": 1848559095.01,
-      "award_id": "693KA921D00008",
-      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
-      "description": "CONTRACT TO PROVIDE ENGINEERING AND TECHNICAL SUPPORT SERVICES AS REQUIRED TO VARIOUS FAA ORGANIZATIONS.",
-      "detected_date": "2026-11-27",
-      "fingerprint": "LDOS|693KA921D00008|1848559095.01|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2020-12-08|",
-      "potential_amount": null,
-      "ticker": "LDOS"
-    },
-    "LDOS|6973GH27D00010": {
-      "award_amount": 0.0,
-      "award_id": "6973GH27D00010",
-      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
-      "description": "THE AAC LETTER CONTRACT FOR MODERNIZATION OF THE FAA AUTOMATION COMMUNICATIONS FOR ALASKA",
-      "detected_date": "2026-11-27",
-      "fingerprint": "LDOS|6973GH27D00010|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2026-11-20|",
-      "potential_amount": null,
-      "ticker": "LDOS"
-    },
-    "LDOS|75FCMC22F0131": {
-      "award_amount": 198530176.02,
-      "award_id": "75FCMC22F0131",
-      "award_type": "DELIVERY ORDER",
-      "description": "THE PURPOSE OF THIS ACTION IS TO PROVIDE FY22 FUNDING FROM PROJECT 000010 HOSTING OPERATIONS AND END-USER SUPPORT (0511: PROGRAM OPERATIONS_DIRECT:DISC), TO PROVIDE END TO END APPLICATION HOSTING SERVICES FOR OVER 300 CMS BUSINESS APPLICATIONS.  THE",
-      "detected_date": "2026-11-27",
-      "fingerprint": "LDOS|75FCMC22F0131|198530176.02|None|DELIVERY ORDER||2022-09-29|2027-09-28",
-      "potential_amount": null,
-      "ticker": "LDOS"
-    },
-    "NOC|70B02C20C00000024": {
-      "award_amount": 367544531.85,
-      "award_id": "70B02C20C00000024",
+    "BA|NNM12AA82C": {
+      "award_amount": 1340720376.0,
+      "award_id": "NNM12AA82C",
       "award_type": "DEFINITIVE CONTRACT",
-      "description": "P-3 AIRCRAFT MAINTENANCE AND LOGISTIC SUPPORT SERVICES",
-      "detected_date": "2026-11-27",
-      "fingerprint": "NOC|70B02C20C00000024|367544531.85|None|DEFINITIVE CONTRACT||2020-09-01|2027-12-31",
+      "description": "INTERIM CRYOGENIC PROPULSION STAGE FOR SLS",
+      "detected_date": "2026-12-01",
+      "fingerprint": "BA|NNM12AA82C|1340720376.0|None|DEFINITIVE CONTRACT||2012-10-01|2027-12-31",
       "potential_amount": null,
-      "ticker": "NOC"
+      "ticker": "BA"
     },
-    "PLTR|36C10B25F0313": {
-      "award_amount": 75412466.95,
-      "award_id": "36C10B25F0313",
-      "award_type": "DELIVERY ORDER",
-      "description": "NATIONAL CENTER FOR VETERANS ANALYSIS AND STATISTICS PLATFORM",
-      "detected_date": "2026-11-27",
-      "fingerprint": "PLTR|36C10B25F0313|75412466.95|None|DELIVERY ORDER||2025-09-30|2027-01-27",
+    "BA|W58RGZ14C0018": {
+      "award_amount": 1491571063.47,
+      "award_id": "W58RGZ14C0018",
+      "award_type": "DEFINITIVE CONTRACT",
+      "description": "ADVANCED PROCUREMENT FUNDING FOR LONG LEAD ITEMS",
+      "detected_date": "2026-12-01",
+      "fingerprint": "BA|W58RGZ14C0018|1491571063.47|None|DEFINITIVE CONTRACT||2014-04-24|2026-09-30",
       "potential_amount": null,
-      "ticker": "PLTR"
+      "ticker": "BA"
+    },
+    "HON|DENA0002839": {
+      "award_amount": 18098909897.15,
+      "award_id": "DENA0002839",
+      "award_type": "DEFINITIVE CONTRACT",
+      "description": "IGF::CL,CT::IGF MANAGEMENT AND OPERATION OF THE NATIONAL SECURITY CAMPUS -- CONTRACT NO. DE-NA0002839",
+      "detected_date": "2026-12-01",
+      "fingerprint": "HON|DENA0002839|18098909897.15|None|DEFINITIVE CONTRACT||2015-07-09|2030-09-30",
+      "potential_amount": null,
+      "ticker": "HON"
     }
   }
 }
