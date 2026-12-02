@@ -1,4 +1,12 @@
 {
-  "date": "2026-12-01",
-  "events": {}
+  "date": "2026-12-02",
+  "events": {
+    "SATL|2026-11-30": {
+      "award_date": "2026-11-30",
+      "fingerprint": "SATL|2026-11-30|830081.04|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-02T11:55:00.078113+00:00",
+      "projected_peak_pct_90d": 103.25744116425093,
+      "ticker": "SATL"
+    }
+  }
 }
