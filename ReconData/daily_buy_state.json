@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "events": {
-    "SATL|2026-11-30": {
-      "award_date": "2026-11-30",
-      "fingerprint": "SATL|2026-11-30|830081.04|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
-      "last_seen_utc": "2026-12-02T11:55:00.078113+00:00",
-      "projected_peak_pct_90d": 103.25744116425093,
-      "ticker": "SATL"
+    "VSEC|2026-12-01": {
+      "award_date": "2026-12-01",
+      "fingerprint": "VSEC|2026-12-01|18989.84|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-03T16:01:27.889547+00:00",
+      "projected_peak_pct_90d": 56.58906800636869,
+      "ticker": "VSEC"
     }
   }
 }
