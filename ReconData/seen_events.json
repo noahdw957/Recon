@@ -575,6 +575,15 @@
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "PASS"
   },
+  "ACN|2026-12-02|229599.40|3|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2026-12-04T21:36:19.430736+00:00",
+    "last_md11_score": 1.2074088821822715,
+    "last_md14_score": 1.5339267629880877,
+    "last_projected_peak_pct_90d": 17.803466377748247,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "PASS"
+  },
   "AVAV|2026-08-24|25100.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
     "first_seen_utc": "2026-08-26T16:44:31.161892+00:00",
     "last_md11_score": 2.8459345946489214,
@@ -1201,6 +1210,15 @@
     "last_md11_score": 1.3465997966191718,
     "last_md14_score": 1.8509891872710624,
     "last_projected_peak_pct_90d": 25.81373562897511,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "PASS"
+  },
+  "BAH|2026-12-02|23980187.03|9|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2026-12-04T21:36:19.434950+00:00",
+    "last_md11_score": 1.3688034620283092,
+    "last_md14_score": 2.0259515437469005,
+    "last_projected_peak_pct_90d": 26.00388209858813,
     "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "PASS"
@@ -2015,6 +2033,15 @@
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "PASS"
   },
+  "CACI|2026-12-02|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2026-12-04T21:36:19.439092+00:00",
+    "last_md11_score": 2.248752762450139,
+    "last_md14_score": 1.9843477039515784,
+    "last_projected_peak_pct_90d": 37.051426420917124,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "BUY"
+  },
   "CAT|2026-08-17|484541.00|3|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
     "first_seen_utc": "2026-08-19T15:10:35.556766+00:00",
     "last_md11_score": 2.563025541633531,
@@ -2542,6 +2569,15 @@
     "last_md11_score": 3.2680465334119497,
     "last_md14_score": 2.9263478269832994,
     "last_projected_peak_pct_90d": 26.819665927846764,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "BUY"
+  },
+  "DE|2026-12-02|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2026-12-04T21:36:19.443179+00:00",
+    "last_md11_score": 3.263387638960441,
+    "last_md14_score": 2.950416257209149,
+    "last_projected_peak_pct_90d": 31.394710694984987,
     "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "BUY"
@@ -3464,6 +3500,15 @@
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "PASS"
   },
+  "GD|2026-12-02|2220.00|3|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2026-12-04T21:36:19.447293+00:00",
+    "last_md11_score": 1.2588186327517088,
+    "last_md14_score": 1.6986567266946984,
+    "last_projected_peak_pct_90d": 11.26139768615227,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "PASS"
+  },
   "GE|2026-08-17|53561.40|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
     "first_seen_utc": "2026-08-19T15:10:35.577499+00:00",
     "last_md11_score": 2.2220052116958575,
@@ -3811,6 +3856,15 @@
     "last_md11_score": 1.398133517597997,
     "last_md14_score": 1.5927026146156034,
     "last_projected_peak_pct_90d": 14.328945461784606,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "PASS"
+  },
+  "GE|2026-12-02|0.70|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2026-12-04T21:36:19.451630+00:00",
+    "last_md11_score": 2.096655175666348,
+    "last_md14_score": 1.5859054767906866,
+    "last_projected_peak_pct_90d": 19.193398644482695,
     "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "PASS"
@@ -4859,6 +4913,15 @@
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "PASS"
   },
+  "IBM|2026-12-02|1529810.81|2|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2026-12-04T21:36:19.455646+00:00",
+    "last_md11_score": 1.2377390040443634,
+    "last_md14_score": 1.4956600849624737,
+    "last_projected_peak_pct_90d": 10.941798837723674,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "PASS"
+  },
   "KTOS|2026-08-20|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
     "first_seen_utc": "2026-08-24T15:30:41.166940+00:00",
     "last_md11_score": 3.0771546738756244,
@@ -5548,6 +5611,15 @@
     "last_md11_score": 1.156048153682403,
     "last_md14_score": 1.4481646164991937,
     "last_projected_peak_pct_90d": 24.269044665770338,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "PASS"
+  },
+  "LDOS|2026-12-02|4536792.04|4|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2026-12-04T21:36:19.459697+00:00",
+    "last_md11_score": 1.138598442884858,
+    "last_md14_score": 1.6012171225368887,
+    "last_projected_peak_pct_90d": 24.022459252891345,
     "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "PASS"
@@ -6646,6 +6718,15 @@
     "last_md11_score": 1.4820537368427031,
     "last_md14_score": 1.6349684067214385,
     "last_projected_peak_pct_90d": 34.50386266204721,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "PASS"
+  },
+  "PSN|2026-12-02|127505.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2026-12-04T21:36:19.463722+00:00",
+    "last_md11_score": 1.4174736178036444,
+    "last_md14_score": 1.8630750803950553,
+    "last_projected_peak_pct_90d": 32.99855114246162,
     "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "PASS"

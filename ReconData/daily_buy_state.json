@@ -1,12 +1,19 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "events": {
-    "VSEC|2026-12-01": {
-      "award_date": "2026-12-01",
-      "fingerprint": "VSEC|2026-12-01|18989.84|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
-      "last_seen_utc": "2026-12-03T16:01:27.889547+00:00",
-      "projected_peak_pct_90d": 56.58906800636869,
-      "ticker": "VSEC"
+    "CACI|2026-12-02": {
+      "award_date": "2026-12-02",
+      "fingerprint": "CACI|2026-12-02|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-04T21:36:19.439088+00:00",
+      "projected_peak_pct_90d": 37.051426420917124,
+      "ticker": "CACI"
+    },
+    "DE|2026-12-02": {
+      "award_date": "2026-12-02",
+      "fingerprint": "DE|2026-12-02|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-04T21:36:19.443175+00:00",
+      "projected_peak_pct_90d": 31.394710694984987,
+      "ticker": "DE"
     }
   }
 }

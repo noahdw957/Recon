@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "events": {
-    "ACN|47QFCA21F0065": {
-      "award_amount": 166518322.0,
-      "award_id": "47QFCA21F0065",
+    "ACN|205AE926F00106": {
+      "award_amount": 142707392.74,
+      "award_id": "205AE926F00106",
       "award_type": "DELIVERY ORDER",
-      "description": "AWARDED TASK ORDER 47QFCA21F0065 FOR THE USMS MISSION MODERNIZATION PROGRAM.",
-      "detected_date": "2026-12-03",
-      "fingerprint": "ACN|47QFCA21F0065|166518322.0|None|DELIVERY ORDER||2021-08-06|2027-08-05",
+      "description": "INTEGRATED ENTERPRISE PORTALS (IEP) 1.5 BRIDGE",
+      "detected_date": "2026-12-04",
+      "fingerprint": "ACN|205AE926F00106|142707392.74|None|DELIVERY ORDER||2026-08-15|2027-08-14",
       "potential_amount": null,
       "ticker": "ACN"
     },
-    "ACN|89233125FNA000176": {
-      "award_amount": 95153756.65,
-      "award_id": "89233125FNA000176",
-      "award_type": "BPA CALL",
-      "description": "THE NNSA OCIO IS IN NEED OF IT OPERATIONS TO INCLUDE: SERVICE OPERATIONS AND MANAGEMENT SERVICES, PATCH MANAGEMENT, HOSTING AND CLOUD SERVICES, CYBERSECURITY SUPPORT SERVICES, UNIFIED COMMUNICATIONS AND MESSAGING SERVICES (UCMS) AND SOFTWARE DEVELOPM",
-      "detected_date": "2026-12-03",
-      "fingerprint": "ACN|89233125FNA000176|95153756.65|None|BPA CALL||2025-01-23|2027-01-22",
+    "BAH|47QFCA22F0047": {
+      "award_amount": 1305451407.53,
+      "award_id": "47QFCA22F0047",
+      "award_type": "DELIVERY ORDER",
+      "description": "TASK ORDER AWARD",
+      "detected_date": "2026-12-04",
+      "fingerprint": "BAH|47QFCA22F0047|1305451407.53|None|DELIVERY ORDER||2022-09-06|2027-09-05",
       "potential_amount": null,
-      "ticker": "ACN"
+      "ticker": "BAH"
     },
-    "BA|80MSFC20C0052": {
-      "award_amount": 3012749081.0,
-      "award_id": "80MSFC20C0052",
-      "award_type": "DEFINITIVE CONTRACT",
-      "description": "SPACE LAUNCH SYSTEM (SLS) STAGES PRODUCTION AND EVOLUTION CONTRACT (SPEC)",
-      "detected_date": "2026-12-03",
-      "fingerprint": "BA|80MSFC20C0052|3012749081.0|None|DEFINITIVE CONTRACT||2019-10-16|2028-07-01",
+    "BAH|47QFCA25F0033": {
+      "award_amount": 348615523.0,
+      "award_id": "47QFCA25F0033",
+      "award_type": "DELIVERY ORDER",
+      "description": "AFRL SHADOW RAPTOR",
+      "detected_date": "2026-12-04",
+      "fingerprint": "BAH|47QFCA25F0033|348615523.0|None|DELIVERY ORDER||2025-09-12|2027-09-11",
+      "potential_amount": null,
+      "ticker": "BAH"
+    },
+    "BAH|47QFWA21F0008": {
+      "award_amount": 109688502.88,
+      "award_id": "47QFWA21F0008",
+      "award_type": "DELIVERY ORDER",
+      "description": "KC135 TANKER SUPPORT SYSTEMS PROGRAM OFFICE, WRIGHT PATTERSON AFB, DAYTON OHIO",
+      "detected_date": "2026-12-04",
+      "fingerprint": "BAH|47QFWA21F0008|109688502.88|None|DELIVERY ORDER||2021-02-22|2026-08-21",
+      "potential_amount": null,
+      "ticker": "BAH"
+    },
+    "BA|FA811925F0020": {
+      "award_amount": 75474020.51,
+      "award_id": "FA811925F0020",
+      "award_type": "DELIVERY ORDER",
+      "description": "REPAIR OF KC-135 COWLING AND FAN DUCTS",
+      "detected_date": "2026-12-04",
+      "fingerprint": "BA|FA811925F0020|75474020.51|None|DELIVERY ORDER||2025-04-30|2030-05-30",
       "potential_amount": null,
       "ticker": "BA"
     },
-    "CACI|19AQMM27D0051": {
+    "CACI|N0018918DZ043": {
       "award_amount": 0.0,
-      "award_id": "19AQMM27D0051",
+      "award_id": "N0018918DZ043",
       "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
-      "description": "INL COLOMBIA CONSTRUCTION IDIQ",
-      "detected_date": "2026-12-03",
-      "fingerprint": "CACI|19AQMM27D0051|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2026-12-01|",
+      "description": "BUSINESS MANAGEMENT SUPPORT",
+      "detected_date": "2026-12-04",
+      "fingerprint": "CACI|N0018918DZ043|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2018-07-31|",
       "potential_amount": null,
       "ticker": "CACI"
     },
-    "GD|47QFCA22F0018": {
-      "award_amount": 484331272.0,
-      "award_id": "47QFCA22F0018",
-      "award_type": "DELIVERY ORDER",
-      "description": "MANAGED APPLICATION, INFRASTRUCTURE, NETWORKING, ENTERPRISE, AND SECURITY SERVICES (MAINES) IN SUPPORT OF THE ENVIRONMENTAL PROTECTION AGENCY (EPA)",
-      "detected_date": "2026-12-03",
-      "fingerprint": "GD|47QFCA22F0018|484331272.0|None|DELIVERY ORDER||2022-04-04|2027-04-03",
-      "potential_amount": null,
-      "ticker": "GD"
-    },
-    "GD|FA830717F0004": {
-      "award_amount": 105817944.0,
-      "award_id": "FA830717F0004",
-      "award_type": "DELIVERY ORDER",
-      "description": "IGF::OT::IGF MEDIUM LARGESAT COMMON SOLUTION (MLCS)",
-      "detected_date": "2026-12-03",
-      "fingerprint": "GD|FA830717F0004|105817944.0|None|DELIVERY ORDER||2017-02-28|2026-03-01",
-      "potential_amount": null,
-      "ticker": "GD"
-    },
-    "GD|W912CH24F0008": {
-      "award_amount": 54006620.0,
-      "award_id": "W912CH24F0008",
-      "award_type": "DELIVERY ORDER",
-      "description": "LOGISTICS ENGINEERING SUPPORT FOR PM-SBCT",
-      "detected_date": "2026-12-03",
-      "fingerprint": "GD|W912CH24F0008|54006620.0|None|DELIVERY ORDER||2024-04-11|2028-12-31",
-      "potential_amount": null,
-      "ticker": "GD"
-    },
-    "GD|W912CH25C0055": {
-      "award_amount": 757058000.0,
-      "award_id": "W912CH25C0055",
-      "award_type": "DEFINITIVE CONTRACT",
-      "description": "ABRAMS ENGINEERING PROGRAM IS A MODIFICATION TO THE EXISTING ABRAMS FLEET.",
-      "detected_date": "2026-12-03",
-      "fingerprint": "GD|W912CH25C0055|757058000.0|None|DEFINITIVE CONTRACT||2025-06-30|2031-11-26",
-      "potential_amount": null,
-      "ticker": "GD"
-    },
-    "HON|70Z03826DJ0000004": {
+    "HON|47QSMS27D006M": {
       "award_amount": 0.0,
-      "award_id": "70Z03826DJ0000004",
-      "award_type": "INDEFINITE DELIVERY / REQUIREMENTS",
-      "description": "PROCUREMENT OF REPAIR SERVICES FOR MODULATING VALVES UTILIZED IN THE REPAIR AND MAINTENANCE OF THE MH-60T AIRCRAFT.",
-      "detected_date": "2026-12-03",
-      "fingerprint": "HON|70Z03826DJ0000004|0.0|None|INDEFINITE DELIVERY / REQUIREMENTS||2026-08-01|",
+      "award_id": "47QSMS27D006M",
+      "award_type": "FSS",
+      "description": "FEDERAL SUPPLY SCHEDULE CONTRACT",
+      "detected_date": "2026-12-04",
+      "fingerprint": "HON|47QSMS27D006M|0.0|None|FSS||2026-12-02|",
       "potential_amount": null,
       "ticker": "HON"
     },
-    "LDOS|693KA720C00002": {
-      "award_amount": 697735114.33,
-      "award_id": "693KA720C00002",
-      "award_type": "DEFINITIVE CONTRACT",
-      "description": "FUTURE FLIGHT SERVICES PROGRAM",
-      "detected_date": "2026-12-03",
-      "fingerprint": "LDOS|693KA720C00002|697735114.33|None|DEFINITIVE CONTRACT||2019-11-26|2027-11-30",
+    "HON|FA853924D0003": {
+      "award_amount": 0.0,
+      "award_id": "FA853924D0003",
+      "award_type": "INDEFINITE DELIVERY / REQUIREMENTS",
+      "description": "REPAIR OF THE ENHANCED TRAFFIC COLLISION AVOIDANCE SYSTEM",
+      "detected_date": "2026-12-04",
+      "fingerprint": "HON|FA853924D0003|0.0|None|INDEFINITE DELIVERY / REQUIREMENTS||2024-07-24|",
       "potential_amount": null,
-      "ticker": "LDOS"
+      "ticker": "HON"
+    },
+    "HON|HUDCPHI01077PHIT0001": {
+      "award_amount": 109790439.07,
+      "award_id": "HUDCPHI01077PHIT0001",
+      "award_type": "DELIVERY ORDER",
+      "description": "ENERGY SAVINGS PERFORMANCE CONTRACT (HEADQUARTERS BUILDING)",
+      "detected_date": "2026-12-04",
+      "fingerprint": "HON|HUDCPHI01077PHIT0001|109790439.07|None|DELIVERY ORDER||2009-12-30|2026-12-01",
+      "potential_amount": null,
+      "ticker": "HON"
+    },
+    "IBM|47QMCB25C0001": {
+      "award_amount": 153035411.57,
+      "award_id": "47QMCB25C0001",
+      "award_type": "DEFINITIVE CONTRACT",
+      "description": "E-GOV TRAVEL SERVICE, NEXT GENERATION (ETSNEXT) TRAVEL AND EXPENSE (T&E) TECHNOLOGY MANAGED SERVICE",
+      "detected_date": "2026-12-04",
+      "fingerprint": "IBM|47QMCB25C0001|153035411.57|None|DEFINITIVE CONTRACT||2024-11-26|2027-11-25",
+      "potential_amount": null,
+      "ticker": "IBM"
     },
     "LDOS|693KA921D00008": {
-      "award_amount": 1847933191.67,
+      "award_amount": 1847921715.2,
       "award_id": "693KA921D00008",
       "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
       "description": "CONTRACT TO PROVIDE ENGINEERING AND TECHNICAL SUPPORT SERVICES AS REQUIRED TO VARIOUS FAA ORGANIZATIONS.",
-      "detected_date": "2026-12-03",
-      "fingerprint": "LDOS|693KA921D00008|1847933191.67|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2020-12-08|",
+      "detected_date": "2026-12-04",
+      "fingerprint": "LDOS|693KA921D00008|1847921715.2|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2020-12-08|",
       "potential_amount": null,
       "ticker": "LDOS"
     },
-    "LDOS|75N98122F00001": {
-      "award_amount": 90130837.61,
-      "award_id": "75N98122F00001",
-      "award_type": "DELIVERY ORDER",
-      "description": "THE PURPOSE IS TO AWARD A TASK ORDER FOR THE DEPARTMENT OF HEALTH AND HUMAN SERVICES, ADMINISTRATION FOR CHILDREN AND FAMILIES, OFFICE OF CHILD SUPPORT ENFORCEMENT, DIVISION OF FEDERAL SYSTEMS, OPERATIONS, MAINTENANCE, AND ENHANCEMENTS FOR OCSE FEDER",
-      "detected_date": "2026-12-03",
-      "fingerprint": "LDOS|75N98122F00001|90130837.61|None|DELIVERY ORDER||2021-11-20|2027-01-19",
+    "LDOS|80NSSC19D0001": {
+      "award_amount": 813846603.53,
+      "award_id": "80NSSC19D0001",
+      "award_type": "INDEFINITE DELIVERY / DEFINITE QUANTITY",
+      "description": "IT AND TELECOM - END USER AS A SERVICE: CONFERENCING, AV, HELPDESK, DESKSIDE SUPPORT, WORKSPACE, PRI. NASA END-USER SERVICES & TECHNOLOGIES (NEST)",
+      "detected_date": "2026-12-04",
+      "fingerprint": "LDOS|80NSSC19D0001|813846603.53|None|INDEFINITE DELIVERY / DEFINITE QUANTITY||2019-03-01|",
       "potential_amount": null,
       "ticker": "LDOS"
     },
-    "PSN|47QFCA21F0042": {
-      "award_amount": 643524405.56,
-      "award_id": "47QFCA21F0042",
-      "award_type": "DELIVERY ORDER",
-      "description": "THE PURPOSE OF THIS AWARD IS FOR THE C5ISR, EXERCISES, OPERATIONS, AND INFORMATION SERVICES (CEOIS) TASK ORDER IS TO PROVIDE NEAR REAL-TIME SITUATIONAL AWARENESS AND DECISION SUPPORT TO THE DOD COMBATANT COMMANDS (CCMDS)",
-      "detected_date": "2026-12-03",
-      "fingerprint": "PSN|47QFCA21F0042|643524405.56|None|DELIVERY ORDER||2021-04-21|2027-06-15",
+    "LDOS|DTFAWA16C00021": {
+      "award_amount": 595814120.33,
+      "award_id": "DTFAWA16C00021",
+      "award_type": "DEFINITIVE CONTRACT",
+      "description": "TERMINAL FLIGHT DATA MANAGER IGF::OT::IGF",
+      "detected_date": "2026-12-04",
+      "fingerprint": "LDOS|DTFAWA16C00021|595814120.33|None|DEFINITIVE CONTRACT||2016-06-28|2028-06-29",
       "potential_amount": null,
-      "ticker": "PSN"
+      "ticker": "LDOS"
     },
-    "PSN|89233122FNA000107": {
-      "award_amount": 53019427.59,
-      "award_id": "89233122FNA000107",
-      "award_type": "BPA CALL",
-      "description": "THE Y-12 ACQUISITION AND PROJECT MANAGEMENT OFFICE (APMO), NA-93, PROVIDES CONTRACT MANAGEMENT AND CONTRACT OVERSIGHT FOR ONGOING CAPITAL PROJECTS AND MAJOR ITEMS OF EQUIPMENT AT THE Y-12 SITE IN OAK RIDGE, TENNESSEE. THE APMO ORGANIZATION IS COMPRIS",
-      "detected_date": "2026-12-03",
-      "fingerprint": "PSN|89233122FNA000107|53019427.59|None|BPA CALL||2022-09-28|2027-09-27",
+    "LDOS|HQ003426DE006": {
+      "award_amount": 0.0,
+      "award_id": "HQ003426DE006",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "JOINT DATA AND ANALYTIC SUPPORT SERVICES",
+      "detected_date": "2026-12-04",
+      "fingerprint": "LDOS|HQ003426DE006|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2026-01-30|",
       "potential_amount": null,
-      "ticker": "PSN"
+      "ticker": "LDOS"
     }
   }
 }
