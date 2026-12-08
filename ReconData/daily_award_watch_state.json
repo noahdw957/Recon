@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-08",
   "events": {
     "ACN|205AE926F00106": {
-      "award_amount": 142707392.74,
+      "award_amount": 142914294.5,
       "award_id": "205AE926F00106",
       "award_type": "DELIVERY ORDER",
       "description": "INTEGRATED ENTERPRISE PORTALS (IEP) 1.5 BRIDGE",
-      "detected_date": "2026-12-04",
-      "fingerprint": "ACN|205AE926F00106|142707392.74|None|DELIVERY ORDER||2026-08-15|2027-08-14",
+      "detected_date": "2026-12-08",
+      "fingerprint": "ACN|205AE926F00106|142914294.5|None|DELIVERY ORDER||2026-08-15|2027-08-14",
       "potential_amount": null,
       "ticker": "ACN"
     },
-    "BAH|47QFCA22F0047": {
-      "award_amount": 1305451407.53,
-      "award_id": "47QFCA22F0047",
+    "BAH|47QFCA23F0014": {
+      "award_amount": 562343102.4,
+      "award_id": "47QFCA23F0014",
       "award_type": "DELIVERY ORDER",
-      "description": "TASK ORDER AWARD",
-      "detected_date": "2026-12-04",
-      "fingerprint": "BAH|47QFCA22F0047|1305451407.53|None|DELIVERY ORDER||2022-09-06|2027-09-05",
+      "description": "ENGINEERING DEVELOPMENT INTEGRATION AND TECHNOLOGYBASED SOLUTIONS EDITS",
+      "detected_date": "2026-12-08",
+      "fingerprint": "BAH|47QFCA23F0014|562343102.4|None|DELIVERY ORDER||2023-02-20|2028-02-23",
       "potential_amount": null,
       "ticker": "BAH"
     },
-    "BAH|47QFCA25F0033": {
-      "award_amount": 348615523.0,
-      "award_id": "47QFCA25F0033",
-      "award_type": "DELIVERY ORDER",
-      "description": "AFRL SHADOW RAPTOR",
-      "detected_date": "2026-12-04",
-      "fingerprint": "BAH|47QFCA25F0033|348615523.0|None|DELIVERY ORDER||2025-09-12|2027-09-11",
+    "BAH|75FCMC19D0084": {
+      "award_amount": 0.0,
+      "award_id": "75FCMC19D0084",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "RESEARCH, MEASUREMENT, ASSESSMENT, DESIGN, AND ANALYSIS (RMADA) 2",
+      "detected_date": "2026-12-08",
+      "fingerprint": "BAH|75FCMC19D0084|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2019-09-26|",
       "potential_amount": null,
       "ticker": "BAH"
     },
-    "BAH|47QFWA21F0008": {
-      "award_amount": 109688502.88,
-      "award_id": "47QFWA21F0008",
-      "award_type": "DELIVERY ORDER",
-      "description": "KC135 TANKER SUPPORT SYSTEMS PROGRAM OFFICE, WRIGHT PATTERSON AFB, DAYTON OHIO",
-      "detected_date": "2026-12-04",
-      "fingerprint": "BAH|47QFWA21F0008|109688502.88|None|DELIVERY ORDER||2021-02-22|2026-08-21",
-      "potential_amount": null,
-      "ticker": "BAH"
-    },
-    "BA|FA811925F0020": {
-      "award_amount": 75474020.51,
-      "award_id": "FA811925F0020",
-      "award_type": "DELIVERY ORDER",
-      "description": "REPAIR OF KC-135 COWLING AND FAN DUCTS",
-      "detected_date": "2026-12-04",
-      "fingerprint": "BA|FA811925F0020|75474020.51|None|DELIVERY ORDER||2025-04-30|2030-05-30",
+    "BA|80MSFC20C0052": {
+      "award_amount": 3012749081.0,
+      "award_id": "80MSFC20C0052",
+      "award_type": "DEFINITIVE CONTRACT",
+      "description": "SPACE LAUNCH SYSTEM (SLS) STAGES PRODUCTION AND EVOLUTION CONTRACT (SPEC)",
+      "detected_date": "2026-12-08",
+      "fingerprint": "BA|80MSFC20C0052|3012749081.0|None|DEFINITIVE CONTRACT||2019-10-16|2029-06-13",
       "potential_amount": null,
       "ticker": "BA"
     },
-    "CACI|N0018918DZ043": {
-      "award_amount": 0.0,
-      "award_id": "N0018918DZ043",
+    "CACI|80JSC023DA010": {
+      "award_amount": 19594905.78,
+      "award_id": "80JSC023DA010",
       "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
-      "description": "BUSINESS MANAGEMENT SUPPORT",
-      "detected_date": "2026-12-04",
-      "fingerprint": "CACI|N0018918DZ043|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2018-07-31|",
+      "description": "SSTIII SUPPORT & RELATED SERVICES PRIMARILY FOR JSC ENGINEERING DIRECTORATE'S SOFTWARE, ROBOTICS, AND SIMULATION DIVISION, AEROSCIENCE & FLIGHT MECHANICS DIVISION, PROPULSION & POWER DIVISION, & AVIONICS SYSTEMS DIVISION & IS AVAILABLE TO OTHERS..",
+      "detected_date": "2026-12-08",
+      "fingerprint": "CACI|80JSC023DA010|19594905.78|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2023-03-01|",
       "potential_amount": null,
       "ticker": "CACI"
     },
-    "HON|47QSMS27D006M": {
+    "CAT|SPE7MX26D5027": {
       "award_amount": 0.0,
-      "award_id": "47QSMS27D006M",
-      "award_type": "FSS",
-      "description": "FEDERAL SUPPLY SCHEDULE CONTRACT",
-      "detected_date": "2026-12-04",
-      "fingerprint": "HON|47QSMS27D006M|0.0|None|FSS||2026-12-02|",
+      "award_id": "SPE7MX26D5027",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "4610139664!",
+      "detected_date": "2026-12-08",
+      "fingerprint": "CAT|SPE7MX26D5027|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2026-07-28|",
+      "potential_amount": null,
+      "ticker": "CAT"
+    },
+    "HON|W912QR26DA037": {
+      "award_amount": 0.0,
+      "award_id": "W912QR26DA037",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "INDEFINITE DELIVERY INDEFINITE QUANTITY (IDIQ) DESIGN BUILD AND DESIGN BID BUILD MULTIPLE AWARD TASK ORDER CONTRACT (MATOC) TO SUPPORT CONSTRUCTION REQUIREMENTS FOR THE ENERGY RESILIENCE AND CONSERVATION INVESTMENT PROGRAM (ERCIP) NATIONWIDE.",
+      "detected_date": "2026-12-08",
+      "fingerprint": "HON|W912QR26DA037|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2026-04-17|",
       "potential_amount": null,
       "ticker": "HON"
     },
-    "HON|FA853924D0003": {
-      "award_amount": 0.0,
-      "award_id": "FA853924D0003",
-      "award_type": "INDEFINITE DELIVERY / REQUIREMENTS",
-      "description": "REPAIR OF THE ENHANCED TRAFFIC COLLISION AVOIDANCE SYSTEM",
-      "detected_date": "2026-12-04",
-      "fingerprint": "HON|FA853924D0003|0.0|None|INDEFINITE DELIVERY / REQUIREMENTS||2024-07-24|",
-      "potential_amount": null,
-      "ticker": "HON"
-    },
-    "HON|HUDCPHI01077PHIT0001": {
-      "award_amount": 109790439.07,
-      "award_id": "HUDCPHI01077PHIT0001",
+    "LDOS|15A00020FAQA00189": {
+      "award_amount": 640145188.57,
+      "award_id": "15A00020FAQA00189",
       "award_type": "DELIVERY ORDER",
-      "description": "ENERGY SAVINGS PERFORMANCE CONTRACT (HEADQUARTERS BUILDING)",
-      "detected_date": "2026-12-04",
-      "fingerprint": "HON|HUDCPHI01077PHIT0001|109790439.07|None|DELIVERY ORDER||2009-12-30|2026-12-01",
+      "description": "ESA V MANAGED SERVICES (ATF AND FCS)",
+      "detected_date": "2026-12-08",
+      "fingerprint": "LDOS|15A00020FAQA00189|640145188.57|None|DELIVERY ORDER||2020-05-01|2027-04-30",
       "potential_amount": null,
-      "ticker": "HON"
+      "ticker": "LDOS"
     },
-    "IBM|47QMCB25C0001": {
-      "award_amount": 153035411.57,
-      "award_id": "47QMCB25C0001",
-      "award_type": "DEFINITIVE CONTRACT",
-      "description": "E-GOV TRAVEL SERVICE, NEXT GENERATION (ETSNEXT) TRAVEL AND EXPENSE (T&E) TECHNOLOGY MANAGED SERVICE",
-      "detected_date": "2026-12-04",
-      "fingerprint": "IBM|47QMCB25C0001|153035411.57|None|DEFINITIVE CONTRACT||2024-11-26|2027-11-25",
+    "LDOS|29FTC121F0002": {
+      "award_amount": 95724888.01,
+      "award_id": "29FTC121F0002",
+      "award_type": "BPA CALL",
+      "description": "SENTINEL NETWORK SERVICES",
+      "detected_date": "2026-12-08",
+      "fingerprint": "LDOS|29FTC121F0002|95724888.01|None|BPA CALL||2020-11-30|2027-11-30",
       "potential_amount": null,
-      "ticker": "IBM"
+      "ticker": "LDOS"
+    },
+    "LDOS|47QFCA23F0039": {
+      "award_amount": 404346432.33,
+      "award_id": "47QFCA23F0039",
+      "award_type": "DELIVERY ORDER",
+      "description": "HOMELAND ENTERPRISE INFORMATION TECHNOLOGY SECURE SERVICES AND SUPPORT (HEITS) TASK ORDER (47QFCA23F0039) AWARD FROM TASK ORDER REQUEST (47QFCA23R0021) IN SUPPORT OF THE DHS.",
+      "detected_date": "2026-12-08",
+      "fingerprint": "LDOS|47QFCA23F0039|404346432.33|None|DELIVERY ORDER||2023-09-11|2030-12-31",
+      "potential_amount": null,
+      "ticker": "LDOS"
     },
     "LDOS|693KA921D00008": {
-      "award_amount": 1847921715.2,
+      "award_amount": 1847890897.87,
       "award_id": "693KA921D00008",
       "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
       "description": "CONTRACT TO PROVIDE ENGINEERING AND TECHNICAL SUPPORT SERVICES AS REQUIRED TO VARIOUS FAA ORGANIZATIONS.",
-      "detected_date": "2026-12-04",
-      "fingerprint": "LDOS|693KA921D00008|1847921715.2|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2020-12-08|",
+      "detected_date": "2026-12-08",
+      "fingerprint": "LDOS|693KA921D00008|1847890897.87|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2020-12-08|",
       "potential_amount": null,
       "ticker": "LDOS"
     },
-    "LDOS|80NSSC19D0001": {
-      "award_amount": 813846603.53,
-      "award_id": "80NSSC19D0001",
-      "award_type": "INDEFINITE DELIVERY / DEFINITE QUANTITY",
-      "description": "IT AND TELECOM - END USER AS A SERVICE: CONFERENCING, AV, HELPDESK, DESKSIDE SUPPORT, WORKSPACE, PRI. NASA END-USER SERVICES & TECHNOLOGIES (NEST)",
-      "detected_date": "2026-12-04",
-      "fingerprint": "LDOS|80NSSC19D0001|813846603.53|None|INDEFINITE DELIVERY / DEFINITE QUANTITY||2019-03-01|",
-      "potential_amount": null,
-      "ticker": "LDOS"
-    },
-    "LDOS|DTFAWA16C00021": {
-      "award_amount": 595814120.33,
-      "award_id": "DTFAWA16C00021",
-      "award_type": "DEFINITIVE CONTRACT",
-      "description": "TERMINAL FLIGHT DATA MANAGER IGF::OT::IGF",
-      "detected_date": "2026-12-04",
-      "fingerprint": "LDOS|DTFAWA16C00021|595814120.33|None|DEFINITIVE CONTRACT||2016-06-28|2028-06-29",
-      "potential_amount": null,
-      "ticker": "LDOS"
-    },
-    "LDOS|HQ003426DE006": {
+    "NOC|FA853816D0014": {
       "award_amount": 0.0,
-      "award_id": "HQ003426DE006",
+      "award_id": "FA853816D0014",
       "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
-      "description": "JOINT DATA AND ANALYTIC SUPPORT SERVICES",
-      "detected_date": "2026-12-04",
-      "fingerprint": "LDOS|HQ003426DE006|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2026-01-30|",
+      "description": "IGF::OT::IGF  REPAIR OF APN-241",
+      "detected_date": "2026-12-08",
+      "fingerprint": "NOC|FA853816D0014|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2016-09-30|",
       "potential_amount": null,
-      "ticker": "LDOS"
+      "ticker": "NOC"
+    },
+    "NOC|FA875023F0501": {
+      "award_amount": 380047125.0,
+      "award_id": "FA875023F0501",
+      "award_type": "DELIVERY ORDER",
+      "description": "INTELLIGENCE SYSTEMS INFRASTRUCTURE, TOOLS, AND ENHANCEMENTS (INSITE)",
+      "detected_date": "2026-12-08",
+      "fingerprint": "NOC|FA875023F0501|380047125.0|None|DELIVERY ORDER||2022-12-05|2027-12-03",
+      "potential_amount": null,
+      "ticker": "NOC"
+    },
+    "PSN|W912QR26DA038": {
+      "award_amount": 0.0,
+      "award_id": "W912QR26DA038",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "INDEFINITE DELIVERY INDEFINITE QUANTITY (IDIQ) DESIGN BUILD AND DESIGN BID BUILD MULTIPLE AWARD TASK ORDER CONTRACT (MATOC) TO SUPPORT CONSTRUCTION REQUIREMENTS FOR THE ENERGY RESILIENCE AND CONSERVATION INVESTMENT PROGRAM (ERCIP) NATIONWIDE.",
+      "detected_date": "2026-12-08",
+      "fingerprint": "PSN|W912QR26DA038|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2026-04-17|",
+      "potential_amount": null,
+      "ticker": "PSN"
     }
   }
 }

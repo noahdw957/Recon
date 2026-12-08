@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-08",
   "events": {
-    "CACI|2026-12-02": {
-      "award_date": "2026-12-02",
-      "fingerprint": "CACI|2026-12-02|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
-      "last_seen_utc": "2026-12-04T21:36:19.439088+00:00",
-      "projected_peak_pct_90d": 37.051426420917124,
-      "ticker": "CACI"
+    "LUNR|2026-12-03": {
+      "award_date": "2026-12-03",
+      "fingerprint": "LUNR|2026-12-03|2946333.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-08T03:11:50.841075+00:00",
+      "projected_peak_pct_90d": 102.31958552788478,
+      "ticker": "LUNR"
     },
-    "DE|2026-12-02": {
-      "award_date": "2026-12-02",
-      "fingerprint": "DE|2026-12-02|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
-      "last_seen_utc": "2026-12-04T21:36:19.443175+00:00",
-      "projected_peak_pct_90d": 31.394710694984987,
-      "ticker": "DE"
+    "SATL|2026-12-03": {
+      "award_date": "2026-12-03",
+      "fingerprint": "SATL|2026-12-03|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-08T03:11:50.852783+00:00",
+      "projected_peak_pct_90d": 100.6343133408962,
+      "ticker": "SATL"
     }
   }
 }
