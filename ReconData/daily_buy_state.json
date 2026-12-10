@@ -1,4 +1,19 @@
 {
-  "date": "2026-12-09",
-  "events": {}
+  "date": "2026-12-10",
+  "events": {
+    "SPIR|2026-12-07": {
+      "award_date": "2026-12-07",
+      "fingerprint": "SPIR|2026-12-07|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-10T04:17:22.459894+00:00",
+      "projected_peak_pct_90d": 89.38816895859901,
+      "ticker": "SPIR"
+    },
+    "WWD|2026-12-07": {
+      "award_date": "2026-12-07",
+      "fingerprint": "WWD|2026-12-07|78000.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-10T04:17:22.472140+00:00",
+      "projected_peak_pct_90d": 47.861906824106654,
+      "ticker": "WWD"
+    }
+  }
 }

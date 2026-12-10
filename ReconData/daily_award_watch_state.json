@@ -1,4 +1,95 @@
 {
-  "date": "2026-12-09",
-  "events": {}
+  "date": "2026-12-10",
+  "events": {
+    "ACN|205AE926F00106": {
+      "award_amount": 143429164.34,
+      "award_id": "205AE926F00106",
+      "award_type": "DELIVERY ORDER",
+      "description": "INTEGRATED ENTERPRISE PORTALS (IEP) 1.5 BRIDGE",
+      "detected_date": "2026-12-10",
+      "fingerprint": "ACN|205AE926F00106|143429164.34|None|DELIVERY ORDER||2026-08-15|2027-08-14",
+      "potential_amount": null,
+      "ticker": "ACN"
+    },
+    "BAH|36C10B25F0043": {
+      "award_amount": 145099145.25,
+      "award_id": "36C10B25F0043",
+      "award_type": "DELIVERY ORDER",
+      "description": "TRANSFORMATION SUPPORT SERVICES 2.0 - BASE PERIOD FFP AND ONE MONTH T&M",
+      "detected_date": "2026-12-10",
+      "fingerprint": "BAH|36C10B25F0043|145099145.25|None|DELIVERY ORDER||2025-01-23|2027-01-22",
+      "potential_amount": null,
+      "ticker": "BAH"
+    },
+    "BAH|47QFCA26F0018": {
+      "award_amount": 255715269.0,
+      "award_id": "47QFCA26F0018",
+      "award_type": "DELIVERY ORDER",
+      "description": "THE PURPOSE OF THIS CONTRACT ACTION IS TO AWARD AND INCREMENTALLY FUND THE ENTERPRISE MACHINE LEARNING ANALYTICS AND PERSISTENT SERVICES 3 (EMAPS 3) TASK ORDER.",
+      "detected_date": "2026-12-10",
+      "fingerprint": "BAH|47QFCA26F0018|255715269.0|None|DELIVERY ORDER||2026-06-15|2027-06-14",
+      "potential_amount": null,
+      "ticker": "BAH"
+    },
+    "BAH|47QFMA24F0029": {
+      "award_amount": 58586977.78,
+      "award_id": "47QFMA24F0029",
+      "award_type": "DELIVERY ORDER",
+      "description": "DMDC ZERO TRUST ENTERPRISE DATA SERVICES ZTEDS",
+      "detected_date": "2026-12-10",
+      "fingerprint": "BAH|47QFMA24F0029|58586977.78|None|DELIVERY ORDER||2024-09-25|2027-09-24",
+      "potential_amount": null,
+      "ticker": "BAH"
+    },
+    "ETN|6973GH18D00082": {
+      "award_amount": 0.0,
+      "award_id": "6973GH18D00082",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "PROCURE UNINTERRUPTIBLE POWER SUPPLY (UPS) EQUIPMENT, INTEGRATED LOGISTICS SUPPORT AND TECHNICAL SERVICE",
+      "detected_date": "2026-12-10",
+      "fingerprint": "ETN|6973GH18D00082|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2018-06-22|",
+      "potential_amount": null,
+      "ticker": "ETN"
+    },
+    "GE|70Z03827FX0000005": {
+      "award_amount": 59339148.0,
+      "award_id": "70Z03827FX0000005",
+      "award_type": "DELIVERY ORDER",
+      "description": "PROCUREMENT OF T700-401D ENGINES TO BE UTILIZED ON THE MH-60 MEDIUM RANGE RECOVERY HELICOPTER.",
+      "detected_date": "2026-12-10",
+      "fingerprint": "GE|70Z03827FX0000005|59339148.0|None|DELIVERY ORDER||2026-12-07|2028-06-12",
+      "potential_amount": null,
+      "ticker": "GE"
+    },
+    "IBM|2032H524F00199": {
+      "award_amount": 91403152.5,
+      "award_id": "2032H524F00199",
+      "award_type": "DELIVERY ORDER",
+      "description": "MODERNIZED E-FILE (MEF)",
+      "detected_date": "2026-12-10",
+      "fingerprint": "IBM|2032H524F00199|91403152.5|None|DELIVERY ORDER||2024-06-30|2027-03-29",
+      "potential_amount": null,
+      "ticker": "IBM"
+    },
+    "IBM|75FCMC19D0088": {
+      "award_amount": 0.0,
+      "award_id": "75FCMC19D0088",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "RESEARCH, MEASUREMENT, ASSESSMENT, DESIGN, AND ANALYSIS (RMADA) 2",
+      "detected_date": "2026-12-10",
+      "fingerprint": "IBM|75FCMC19D0088|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2019-09-26|",
+      "potential_amount": null,
+      "ticker": "IBM"
+    },
+    "PSN|70RDA127D00000024": {
+      "award_amount": 250.0,
+      "award_id": "70RDA127D00000024",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "THIS IS TO ESTABLISH A GOVERNMENT-WIDE MULTIPLE-AWARD INDEFINITE DELIVERY/INDEFINITE QUANTITY (IDIQ) CONTRACT VEHICLE FOR BIOMETRIC CAPTURE DEVICES AND PERIPHERAL EQUIPMENT.",
+      "detected_date": "2026-12-10",
+      "fingerprint": "PSN|70RDA127D00000024|250.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2026-12-07|",
+      "potential_amount": null,
+      "ticker": "PSN"
+    }
+  }
 }
