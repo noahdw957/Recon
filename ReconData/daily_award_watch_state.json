@@ -1,4 +1,395 @@
 {
-  "date": "2026-12-11",
-  "events": {}
+  "date": "2026-12-12",
+  "events": {
+    "ACN|140D0421F0253": {
+      "award_amount": 62797220.99,
+      "award_id": "140D0421F0253",
+      "award_type": "DELIVERY ORDER",
+      "description": "MINERALS REVENUE MANAGEMENT SUPPORT SYSTEM - OPERATIONS & MAINTENANCE (O&M) AND TRANSITION SERVICES",
+      "detected_date": "2026-12-12",
+      "fingerprint": "ACN|140D0421F0253|62797220.99|None|DELIVERY ORDER||2021-04-01|2027-09-30",
+      "potential_amount": null,
+      "ticker": "ACN"
+    },
+    "ACN|89303026FIM000188": {
+      "award_amount": 93266611.35,
+      "award_id": "89303026FIM000188",
+      "award_type": "BPA CALL",
+      "description": "BLANKET PURCHASE AGREEMENT (BPA) ORDER FOR CHIEF INFORMATION OFFICER (CIO) BUSINESS OPERATIONS SUPPORT SERVICES (CBOSS) 2.0. ORDER LEVEL MATERIALS (OLM)",
+      "detected_date": "2026-12-12",
+      "fingerprint": "ACN|89303026FIM000188|93266611.35|None|BPA CALL||2025-12-18|2027-12-17",
+      "potential_amount": null,
+      "ticker": "ACN"
+    },
+    "BAH|1605DC19F00268": {
+      "award_amount": 130762250.5,
+      "award_id": "1605DC19F00268",
+      "award_type": "DELIVERY ORDER",
+      "description": "OPERATIONS AND MAINTENANCE SERVICES FOR THE DEPARTMENT OF LABOR NEW CORE FINANCIAL MANAGEMENT SYSTEM.",
+      "detected_date": "2026-12-12",
+      "fingerprint": "BAH|1605DC19F00268|130762250.5|None|DELIVERY ORDER||2019-09-30|2027-02-28",
+      "potential_amount": null,
+      "ticker": "BAH"
+    },
+    "BAH|47QFCA23F0014": {
+      "award_amount": 580738046.4,
+      "award_id": "47QFCA23F0014",
+      "award_type": "DELIVERY ORDER",
+      "description": "ENGINEERING DEVELOPMENT INTEGRATION AND TECHNOLOGYBASED SOLUTIONS EDITS",
+      "detected_date": "2026-12-12",
+      "fingerprint": "BAH|47QFCA23F0014|580738046.4|None|DELIVERY ORDER||2023-02-20|2028-02-23",
+      "potential_amount": null,
+      "ticker": "BAH"
+    },
+    "BAH|47QFCA24F0013": {
+      "award_amount": 96118291.0,
+      "award_id": "47QFCA24F0013",
+      "award_type": "DELIVERY ORDER",
+      "description": "NEBULA",
+      "detected_date": "2026-12-12",
+      "fingerprint": "BAH|47QFCA24F0013|96118291.0|None|DELIVERY ORDER||2024-04-08|2027-04-07",
+      "potential_amount": null,
+      "ticker": "BAH"
+    },
+    "BAH|47QFPA22F0007": {
+      "award_amount": 234316974.42,
+      "award_id": "47QFPA22F0007",
+      "award_type": "DELIVERY ORDER",
+      "description": "REMOTE SENSING SE&I",
+      "detected_date": "2026-12-12",
+      "fingerprint": "BAH|47QFPA22F0007|234316974.42|None|DELIVERY ORDER||2022-01-11|2027-06-18",
+      "potential_amount": null,
+      "ticker": "BAH"
+    },
+    "BAH|47QFSA23F0008": {
+      "award_amount": 54644338.34,
+      "award_id": "47QFSA23F0008",
+      "award_type": "DELIVERY ORDER",
+      "description": "C4ISR TECHNICAL ENGINEERING RESEARCH AND SUSTAINMENT SUPPORT",
+      "detected_date": "2026-12-12",
+      "fingerprint": "BAH|47QFSA23F0008|54644338.34|None|DELIVERY ORDER||2023-01-01|2026-12-31",
+      "potential_amount": null,
+      "ticker": "BAH"
+    },
+    "BAH|47QREA21D0001": {
+      "award_amount": 0.0,
+      "award_id": "47QREA21D0001",
+      "award_type": "FSS",
+      "description": "FEDERAL SUPPLY SCHEDULE CONTRACT",
+      "detected_date": "2026-12-12",
+      "fingerprint": "BAH|47QREA21D0001|0.0|None|FSS||2020-10-01|",
+      "potential_amount": null,
+      "ticker": "BAH"
+    },
+    "BAH|75N94021D00001": {
+      "award_amount": 0.0,
+      "award_id": "75N94021D00001",
+      "award_type": "INDEFINITE DELIVERY / DEFINITE QUANTITY",
+      "description": "THE PURPOSE OF THE NIDDK DATA REPOSITORY REQUIREMENT IS TO MAINTAIN CURRENT REPOSITORY OPERATION AND TO ENHANCE THE NIDDK CENTRAL REPOSITORY PROGRAM.",
+      "detected_date": "2026-12-12",
+      "fingerprint": "BAH|75N94021D00001|0.0|None|INDEFINITE DELIVERY / DEFINITE QUANTITY||2020-12-01|",
+      "potential_amount": null,
+      "ticker": "BAH"
+    },
+    "BAH|80ARC024DA001": {
+      "award_amount": 20073385.93,
+      "award_id": "80ARC024DA001",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "AVIATION SAFETY REPORTING SYSTEM (ASRS) AND RELATED SYSTEMS  THE CONTRACTOR SHALL OPERATE AND MAINTAIN ASRS AND THE RELATED C3RS.",
+      "detected_date": "2026-12-12",
+      "fingerprint": "BAH|80ARC024DA001|20073385.93|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2024-02-09|",
+      "potential_amount": null,
+      "ticker": "BAH"
+    },
+    "BA|80MSFC20C0052": {
+      "award_amount": 3031222081.0,
+      "award_id": "80MSFC20C0052",
+      "award_type": "DEFINITIVE CONTRACT",
+      "description": "SPACE LAUNCH SYSTEM (SLS) STAGES PRODUCTION AND EVOLUTION CONTRACT (SPEC)",
+      "detected_date": "2026-12-12",
+      "fingerprint": "BA|80MSFC20C0052|3031222081.0|None|DEFINITIVE CONTRACT||2019-10-16|2029-06-13",
+      "potential_amount": null,
+      "ticker": "BA"
+    },
+    "BA|NAS1510000": {
+      "award_amount": 22682211531.36,
+      "award_id": "NAS1510000",
+      "award_type": "DEFINITIVE CONTRACT",
+      "description": "INTERNATIONAL SPACE STATION",
+      "detected_date": "2026-12-12",
+      "fingerprint": "BA|NAS1510000|22682211531.36|None|DEFINITIVE CONTRACT||1993-11-15|2028-09-30",
+      "potential_amount": null,
+      "ticker": "BA"
+    },
+    "BA|NNM12AA82C": {
+      "award_amount": 1376933376.0,
+      "award_id": "NNM12AA82C",
+      "award_type": "DEFINITIVE CONTRACT",
+      "description": "INTERIM CRYOGENIC PROPULSION STAGE FOR SLS",
+      "detected_date": "2026-12-12",
+      "fingerprint": "BA|NNM12AA82C|1376933376.0|None|DEFINITIVE CONTRACT||2012-10-01|2027-12-31",
+      "potential_amount": null,
+      "ticker": "BA"
+    },
+    "CACI|47QFRA24F0005": {
+      "award_amount": 988913957.36,
+      "award_id": "47QFRA24F0005",
+      "award_type": "DELIVERY ORDER",
+      "description": "CDM DEFEND GROUP A  BRIDGE TASK ORDER",
+      "detected_date": "2026-12-12",
+      "fingerprint": "CACI|47QFRA24F0005|988913957.36|None|DELIVERY ORDER||2024-05-01|2027-04-30",
+      "potential_amount": null,
+      "ticker": "CACI"
+    },
+    "CACI|80JSC023DA010": {
+      "award_amount": 24593107.67,
+      "award_id": "80JSC023DA010",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "SSTIII SUPPORT & RELATED SERVICES PRIMARILY FOR JSC ENGINEERING DIRECTORATE'S SOFTWARE, ROBOTICS, AND SIMULATION DIVISION, AEROSCIENCE & FLIGHT MECHANICS DIVISION, PROPULSION & POWER DIVISION, & AVIONICS SYSTEMS DIVISION & IS AVAILABLE TO OTHERS..",
+      "detected_date": "2026-12-12",
+      "fingerprint": "CACI|80JSC023DA010|24593107.67|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2023-03-01|",
+      "potential_amount": null,
+      "ticker": "CACI"
+    },
+    "CACI|80TECH24CA002": {
+      "award_amount": 320893441.06,
+      "award_id": "80TECH24CA002",
+      "award_type": "DEFINITIVE CONTRACT",
+      "description": "NASA CONSOLIDATED APPLICATION AND PLATFORM SERVICES (NCAPS)",
+      "detected_date": "2026-12-12",
+      "fingerprint": "CACI|80TECH24CA002|320893441.06|None|DEFINITIVE CONTRACT||2024-07-03|2027-06-30",
+      "potential_amount": null,
+      "ticker": "CACI"
+    },
+    "CACI|HTC71121FD086": {
+      "award_amount": 117502449.32,
+      "award_id": "HTC71121FD086",
+      "award_type": "DELIVERY ORDER",
+      "description": "DEFENSE PERSONAL PROPERTY SYSTEM (DPS) INCREMENT 3",
+      "detected_date": "2026-12-12",
+      "fingerprint": "CACI|HTC71121FD086|117502449.32|None|DELIVERY ORDER||2021-08-15|2027-09-30",
+      "potential_amount": null,
+      "ticker": "CACI"
+    },
+    "DE|SPE8EC26D0003": {
+      "award_amount": 0.0,
+      "award_id": "SPE8EC26D0003",
+      "award_type": "INDEFINITE DELIVERY / REQUIREMENTS",
+      "description": "4610126701!",
+      "detected_date": "2026-12-12",
+      "fingerprint": "DE|SPE8EC26D0003|0.0|None|INDEFINITE DELIVERY / REQUIREMENTS||2025-10-22|",
+      "potential_amount": null,
+      "ticker": "DE"
+    },
+    "GD|140D0426F0370": {
+      "award_amount": 79045885.86,
+      "award_id": "140D0426F0370",
+      "award_type": "DELIVERY ORDER",
+      "description": "SUSTAINMENT AND OPERATIONAL SERVICES FOR THE PATIENTS AT THE HEART (PATH) EHR (TASK ORDER NO. 9) FOR DEPARTMENT OF HEALTH AND HUMAN SERVICES (HHS), INDIAN HEALTH SERVICE (IHS).",
+      "detected_date": "2026-12-12",
+      "fingerprint": "GD|140D0426F0370|79045885.86|None|DELIVERY ORDER||2026-05-01|2027-11-08",
+      "potential_amount": null,
+      "ticker": "GD"
+    },
+    "GD|19AQMM18C0185": {
+      "award_amount": 1844498417.56,
+      "award_id": "19AQMM18C0185",
+      "award_type": "DEFINITIVE CONTRACT",
+      "description": "GLOBAL SECURITY ENGINEERING&SUPPLY CHAIN SERVICES.",
+      "detected_date": "2026-12-12",
+      "fingerprint": "GD|19AQMM18C0185|1844498417.56|None|DEFINITIVE CONTRACT||2019-06-19|2029-08-07",
+      "potential_amount": null,
+      "ticker": "GD"
+    },
+    "GD|47QFCA24F0014": {
+      "award_amount": 91445371.0,
+      "award_id": "47QFCA24F0014",
+      "award_type": "DELIVERY ORDER",
+      "description": "THE PURPOSE OF MOD 00 IS TO AWARD TASK ORDER 47QFCA24F0014 FOR THE ASSISTED SERVICE SHARED INFORMATION SYSTEM (ASSIST) MODERNIZATION AND MAINTENANCE SERVICES ACQUISITION.",
+      "detected_date": "2026-12-12",
+      "fingerprint": "GD|47QFCA24F0014|91445371.0|None|DELIVERY ORDER||2024-07-19|2027-07-18",
+      "potential_amount": null,
+      "ticker": "GD"
+    },
+    "GD|70FBTX21F00000025": {
+      "award_amount": 81335188.81,
+      "award_id": "70FBTX21F00000025",
+      "award_type": "BPA CALL",
+      "description": "PURPOSE OF SOLICITATION TO ESTABLISH A CALL ORDER FOR TURNKEY CALL CENTER SUPPORT & TEMPORARY CALL AGENTS",
+      "detected_date": "2026-12-12",
+      "fingerprint": "GD|70FBTX21F00000025|81335188.81|None|BPA CALL||2021-09-03|2022-04-30",
+      "potential_amount": null,
+      "ticker": "GD"
+    },
+    "GD|75FCMC24F0029": {
+      "award_amount": 222792272.34,
+      "award_id": "75FCMC24F0029",
+      "award_type": "DELIVERY ORDER",
+      "description": "MARKETPLACE ASSISTER TECHNICAL SUPPORT (MATS)",
+      "detected_date": "2026-12-12",
+      "fingerprint": "GD|75FCMC24F0029|222792272.34|None|DELIVERY ORDER||2024-02-22|2027-05-21",
+      "potential_amount": null,
+      "ticker": "GD"
+    },
+    "GD|SPE7LX25D0009": {
+      "award_amount": 0.0,
+      "award_id": "SPE7LX25D0009",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "4610114821!TORSION BAR,SUSPENS",
+      "detected_date": "2026-12-12",
+      "fingerprint": "GD|SPE7LX25D0009|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2024-10-18|",
+      "potential_amount": null,
+      "ticker": "GD"
+    },
+    "HON|N0010423DGT01": {
+      "award_amount": 0.0,
+      "award_id": "N0010423DGT01",
+      "award_type": "INDEFINITE DELIVERY / REQUIREMENTS",
+      "description": "GYRO, RING LASER",
+      "detected_date": "2026-12-12",
+      "fingerprint": "HON|N0010423DGT01|0.0|None|INDEFINITE DELIVERY / REQUIREMENTS||2023-04-28|",
+      "potential_amount": null,
+      "ticker": "HON"
+    },
+    "HON|SPE4AX22D0016": {
+      "award_amount": 0.0,
+      "award_id": "SPE4AX22D0016",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "4610085214!",
+      "detected_date": "2026-12-12",
+      "fingerprint": "HON|SPE4AX22D0016|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2022-09-27|",
+      "potential_amount": null,
+      "ticker": "HON"
+    },
+    "LDOS|140D0425D0058": {
+      "award_amount": 0.0,
+      "award_id": "140D0425D0058",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "US AFCEC NEPA/EA/EIS MATOC",
+      "detected_date": "2026-12-12",
+      "fingerprint": "LDOS|140D0425D0058|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2025-09-25|",
+      "potential_amount": null,
+      "ticker": "LDOS"
+    },
+    "LDOS|693KA921D00008": {
+      "award_amount": 1866223800.78,
+      "award_id": "693KA921D00008",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "CONTRACT TO PROVIDE ENGINEERING AND TECHNICAL SUPPORT SERVICES AS REQUIRED TO VARIOUS FAA ORGANIZATIONS.",
+      "detected_date": "2026-12-12",
+      "fingerprint": "LDOS|693KA921D00008|1866223800.78|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2020-12-08|",
+      "potential_amount": null,
+      "ticker": "LDOS"
+    },
+    "LDOS|70FA2022F00000016": {
+      "award_amount": 73968051.76,
+      "award_id": "70FA2022F00000016",
+      "award_type": "DELIVERY ORDER",
+      "description": "CDP TRAINING DELIVERY SERVICES",
+      "detected_date": "2026-12-12",
+      "fingerprint": "LDOS|70FA2022F00000016|73968051.76|None|DELIVERY ORDER||2022-03-14|2027-04-15",
+      "potential_amount": null,
+      "ticker": "LDOS"
+    },
+    "LDOS|75N91019D00024": {
+      "award_amount": 0.0,
+      "award_id": "75N91019D00024",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "NCI FEDERALLY FUNDED RESEARCH AND DEVELOPMENT CENTER (FFRDC) CONTRACT",
+      "detected_date": "2026-12-12",
+      "fingerprint": "LDOS|75N91019D00024|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2019-06-26|",
+      "potential_amount": null,
+      "ticker": "LDOS"
+    },
+    "LDOS|80JSC024CA005": {
+      "award_amount": 125373659.52,
+      "award_id": "80JSC024CA005",
+      "award_type": "DEFINITIVE CONTRACT",
+      "description": "CARGO MISSION CONTRACT 4 (CMC4)",
+      "detected_date": "2026-12-12",
+      "fingerprint": "LDOS|80JSC024CA005|125373659.52|None|DEFINITIVE CONTRACT||2024-10-01|2028-09-30",
+      "potential_amount": null,
+      "ticker": "LDOS"
+    },
+    "LDOS|89243318CFE000003": {
+      "award_amount": 1088546806.0,
+      "award_id": "89243318CFE000003",
+      "award_type": "DEFINITIVE CONTRACT",
+      "description": "RESEARCH SUPPORT SERVICES (RSS)",
+      "detected_date": "2026-12-12",
+      "fingerprint": "LDOS|89243318CFE000003|1088546806.0|None|DEFINITIVE CONTRACT||2018-12-31|2028-12-30",
+      "potential_amount": null,
+      "ticker": "LDOS"
+    },
+    "LDOS|M6785423F4201": {
+      "award_amount": 156184208.71,
+      "award_id": "M6785423F4201",
+      "award_type": "DELIVERY ORDER",
+      "description": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE SMIT ENTERPRISE SUPPORT SERVICES FOR BASE YEAR 3.",
+      "detected_date": "2026-12-12",
+      "fingerprint": "LDOS|M6785423F4201|156184208.71|None|DELIVERY ORDER||2023-05-01|2024-04-30",
+      "potential_amount": null,
+      "ticker": "LDOS"
+    },
+    "LUNR|80HQTR19D0010": {
+      "award_amount": 25000.0,
+      "award_id": "80HQTR19D0010",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "THE PURPOSE OF THIS REQUIREMENT IS TO ACQUIRE END-TO-END COMMERCIAL PAYLOAD SERVICES BETWEEN THE EARTH AND THE LUNAR SURFACE FOR NASA HEADQUARTERS' SCIENCE, HUMAN EXPLORATION AND OPERATIONS, AND SPACE TECHNOLOGY MISSION DIRECTORATES (SMD, HEOMD, AND STMD).  THE CONTRACTOR SHALL PROVIDE ALL ACTIVITIES NECESSARY TO SAFELY INTEGRATE, ACCOMMODATE, TRANSPORT, AND OPERATE NASA PAYLOADS USING CONTRACTOR-PROVIDED ASSETS, INCLUDING LAUNCH VEHICLES, LUNAR LANDER SPACECRAFT, LUNAR SURFACE SYSTEMS, EARTH RE-ENTRY VEHICLES, AND ASSOCIATED RESOURCES.",
+      "detected_date": "2026-12-12",
+      "fingerprint": "LUNR|80HQTR19D0010|25000.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2018-11-29|",
+      "potential_amount": null,
+      "ticker": "LUNR"
+    },
+    "NOC|FA811025F0001": {
+      "award_amount": 282668867.82,
+      "award_id": "FA811025F0001",
+      "award_type": "DELIVERY ORDER",
+      "description": "B-2 CY25-27 PROGRAMMED DEPOT MAINTENANCE (PDM)",
+      "detected_date": "2026-12-12",
+      "fingerprint": "NOC|FA811025F0001|282668867.82|None|DELIVERY ORDER||2025-03-14|2028-09-08",
+      "potential_amount": null,
+      "ticker": "NOC"
+    },
+    "NOC|FA811025F0002": {
+      "award_amount": 81577301.4,
+      "award_id": "FA811025F0002",
+      "award_type": "DELIVERY ORDER",
+      "description": "B-2 HARDWARE SUSTAINING ENGINEERING CY2025-CY2027.",
+      "detected_date": "2026-12-12",
+      "fingerprint": "NOC|FA811025F0002|81577301.4|None|DELIVERY ORDER||2025-01-01|2026-12-31",
+      "potential_amount": null,
+      "ticker": "NOC"
+    },
+    "NOC|FA811025F0003": {
+      "award_amount": 148869408.81,
+      "award_id": "FA811025F0003",
+      "award_type": "DELIVERY ORDER",
+      "description": "B-2 CONTRACTOR LOGISTICS SUPPORT (CLS)",
+      "detected_date": "2026-12-12",
+      "fingerprint": "NOC|FA811025F0003|148869408.81|None|DELIVERY ORDER||2025-03-01|2027-02-28",
+      "potential_amount": null,
+      "ticker": "NOC"
+    },
+    "NOC|FA811026FB001": {
+      "award_amount": 85751475.85,
+      "award_id": "FA811026FB001",
+      "award_type": "DELIVERY ORDER",
+      "description": "THIS REQUIREMENT IS IN ACCORDANCE TO B-2 CY26-CY28 CAPABILITIES, DEVELOPMENT, INNOVATION, AND SUSTAINMENT (CDIS) II PWS DATED 12 DECEMBER 2025.",
+      "detected_date": "2026-12-12",
+      "fingerprint": "NOC|FA811026FB001|85751475.85|None|DELIVERY ORDER||2026-01-01|2029-04-30",
+      "potential_amount": null,
+      "ticker": "NOC"
+    },
+    "PSN|1605AE23F00002": {
+      "award_amount": 96296956.79,
+      "award_id": "1605AE23F00002",
+      "award_type": "DELIVERY ORDER",
+      "description": "PROJECT MANAGEMENT AND OVERSIGHT SUPPORT SERVICES FOR THE JOB CORPS FACILITIES",
+      "detected_date": "2026-12-12",
+      "fingerprint": "PSN|1605AE23F00002|96296956.79|None|DELIVERY ORDER||2024-01-16|2028-01-15",
+      "potential_amount": null,
+      "ticker": "PSN"
+    }
+  }
 }
