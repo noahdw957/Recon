@@ -1,4 +1,47 @@
 {
-  "date": "2026-12-12",
-  "events": {}
+  "date": "2026-12-15",
+  "events": {
+    "CACI|2026-12-09": {
+      "award_date": "2026-12-09",
+      "fingerprint": "CACI|2026-12-09|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-15T10:55:21.408836+00:00",
+      "projected_peak_pct_90d": 37.59602186428528,
+      "ticker": "CACI"
+    },
+    "HON|2026-12-09": {
+      "award_date": "2026-12-09",
+      "fingerprint": "HON|2026-12-09|0.00|2|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-15T10:55:21.377060+00:00",
+      "projected_peak_pct_90d": 23.44770851685591,
+      "ticker": "HON"
+    },
+    "LUNR|2026-12-09": {
+      "award_date": "2026-12-09",
+      "fingerprint": "LUNR|2026-12-09|8560852.98|2|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-15T10:55:21.440012+00:00",
+      "projected_peak_pct_90d": 76.27646384406466,
+      "ticker": "LUNR"
+    },
+    "PSN|2026-12-10": {
+      "award_date": "2026-12-10",
+      "fingerprint": "PSN|2026-12-10|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-15T10:55:21.477442+00:00",
+      "projected_peak_pct_90d": 38.69608165529857,
+      "ticker": "PSN"
+    },
+    "PSN|2026-12-11": {
+      "award_date": "2026-12-11",
+      "fingerprint": "PSN|2026-12-11|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-15T10:55:21.577869+00:00",
+      "projected_peak_pct_90d": 38.63840252088556,
+      "ticker": "PSN"
+    },
+    "VSEC|2026-12-10": {
+      "award_date": "2026-12-10",
+      "fingerprint": "VSEC|2026-12-10|60674.40|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-15T10:55:21.528066+00:00",
+      "projected_peak_pct_90d": 46.52074653313687,
+      "ticker": "VSEC"
+    }
+  }
 }
