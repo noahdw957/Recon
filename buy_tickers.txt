@@ -1,6 +1,8 @@
 ## RECON BUY TICKERS 16DEC26
 
-NO BUYS
+Ticker	Award Date	Pred Gain	Sell Price	Sell Date	%Gain
+ETN	14DEC26	+38%			
+PSN	14DEC26	+38%			
 
 ## LARGE / FRAMEWORK AWARD WATCH - NOT BUY-SCORED
 Ticker	Award ID	Obligated	Potential/Ceiling	Type	Detected
