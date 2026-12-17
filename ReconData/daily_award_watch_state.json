@@ -1,135 +1,25 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "events": {
-    "ACN|36C10D24F0021": {
-      "award_amount": 385730049.72,
-      "award_id": "36C10D24F0021",
+    "ACN|12314418F0020": {
+      "award_amount": 369449537.76,
+      "award_id": "12314418F0020",
       "award_type": "DELIVERY ORDER",
-      "description": "VBA DGIB SUPPORT SERVICES PURCHASE",
-      "detected_date": "2026-12-16",
-      "fingerprint": "ACN|36C10D24F0021|385730049.72|None|DELIVERY ORDER||2023-12-30|2026-12-29",
+      "description": "USDA ENTERPRISE-SCALE FEDRAMP CERTIFIED CLOUD HOSTING SERVICES.  IGF::OT::IGF",
+      "detected_date": "2026-12-17",
+      "fingerprint": "ACN|12314418F0020|369449537.76|None|DELIVERY ORDER||2017-09-19|2027-05-31",
       "potential_amount": null,
       "ticker": "ACN"
     },
-    "BAH|47QFCA26F0018": {
-      "award_amount": 259955247.0,
-      "award_id": "47QFCA26F0018",
+    "BAH|47QFCA24F0003": {
+      "award_amount": 324856022.0,
+      "award_id": "47QFCA24F0003",
       "award_type": "DELIVERY ORDER",
-      "description": "THE PURPOSE OF THIS CONTRACT ACTION IS TO AWARD AND INCREMENTALLY FUND THE ENTERPRISE MACHINE LEARNING ANALYTICS AND PERSISTENT SERVICES 3 (EMAPS 3) TASK ORDER.",
-      "detected_date": "2026-12-16",
-      "fingerprint": "BAH|47QFCA26F0018|259955247.0|None|DELIVERY ORDER||2026-06-15|2027-06-14",
+      "description": "SPACE SYSTEMS COMMAND (SSC) GROUND SYSTEMS ENGINEERING AND INTEGRATION SUPPORT (GSIS) TASK ORDER AWARD.",
+      "detected_date": "2026-12-17",
+      "fingerprint": "BAH|47QFCA24F0003|324856022.0|None|DELIVERY ORDER||2023-11-07|2027-11-06",
       "potential_amount": null,
       "ticker": "BAH"
-    },
-    "BAH|47QFPA22F0004": {
-      "award_amount": 68294143.86,
-      "award_id": "47QFPA22F0004",
-      "award_type": "DELIVERY ORDER",
-      "description": "U2 MISSION PLANNING CELL SUPPORT SERVICES  SOLICITATION IDS ARE: 47QFPA21Q0023 / 47QFPA21R0025",
-      "detected_date": "2026-12-16",
-      "fingerprint": "BAH|47QFPA22F0004|68294143.86|None|DELIVERY ORDER||2021-12-06|2026-06-05",
-      "potential_amount": null,
-      "ticker": "BAH"
-    },
-    "BAH|47QFRA24F0006": {
-      "award_amount": 718187032.9,
-      "award_id": "47QFRA24F0006",
-      "award_type": "DELIVERY ORDER",
-      "description": "CDM DEFEND GROUP BD  BRIDGE TASK ORDER",
-      "detected_date": "2026-12-16",
-      "fingerprint": "BAH|47QFRA24F0006|718187032.9|None|DELIVERY ORDER||2024-05-01|2027-04-30",
-      "potential_amount": null,
-      "ticker": "BAH"
-    },
-    "BAH|49100424F0001": {
-      "award_amount": 167373140.8,
-      "award_id": "49100424F0001",
-      "award_type": "DELIVERY ORDER",
-      "description": "INFORMATION TECHNOLOGY MISSION APPLICATION SUPPORT",
-      "detected_date": "2026-12-16",
-      "fingerprint": "BAH|49100424F0001|167373140.8|None|DELIVERY ORDER||2024-01-01|2027-12-31",
-      "potential_amount": null,
-      "ticker": "BAH"
-    },
-    "BAH|50310220F0017": {
-      "award_amount": 217962473.19,
-      "award_id": "50310220F0017",
-      "award_type": "DELIVERY ORDER",
-      "description": "INFORMATION SYSTEMS TESTING AND COMPLIANCE SUPPORT SERVICES",
-      "detected_date": "2026-12-16",
-      "fingerprint": "BAH|50310220F0017|217962473.19|None|DELIVERY ORDER||2019-12-12|2027-12-11",
-      "potential_amount": null,
-      "ticker": "BAH"
-    },
-    "BA|80MSFC20C0052": {
-      "award_amount": 3061217261.0,
-      "award_id": "80MSFC20C0052",
-      "award_type": "DEFINITIVE CONTRACT",
-      "description": "SPACE LAUNCH SYSTEM (SLS) STAGES PRODUCTION AND EVOLUTION CONTRACT (SPEC)",
-      "detected_date": "2026-12-16",
-      "fingerprint": "BA|80MSFC20C0052|3061217261.0|None|DEFINITIVE CONTRACT||2019-10-16|2029-06-13",
-      "potential_amount": null,
-      "ticker": "BA"
-    },
-    "BA|SPRPA126F0006": {
-      "award_amount": 52410928.2,
-      "award_id": "SPRPA126F0006",
-      "award_type": "DELIVERY ORDER",
-      "description": "V-22 PHASE 2 CONSUMABLE MARKET BASKET",
-      "detected_date": "2026-12-16",
-      "fingerprint": "BA|SPRPA126F0006|52410928.2|None|DELIVERY ORDER||2025-12-22|2026-11-30",
-      "potential_amount": null,
-      "ticker": "BA"
-    },
-    "GD|47QFCA24F0009": {
-      "award_amount": 334197629.0,
-      "award_id": "47QFCA24F0009",
-      "award_type": "DELIVERY ORDER",
-      "description": "THE PURPOSE OF THIS IS TO INCREMENTALLY FUND AND AWARD THE CITS TASK ORDER.",
-      "detected_date": "2026-12-16",
-      "fingerprint": "GD|47QFCA24F0009|334197629.0|None|DELIVERY ORDER||2024-02-05|2027-02-04",
-      "potential_amount": null,
-      "ticker": "GD"
-    },
-    "GD|47QFCA26F0024": {
-      "award_amount": 90724827.0,
-      "award_id": "47QFCA26F0024",
-      "award_type": "DELIVERY ORDER",
-      "description": "ENTERPRISE NETWORK OPERATIONS AND CYBERSECURITY SUPPORT ENOCS",
-      "detected_date": "2026-12-16",
-      "fingerprint": "GD|47QFCA26F0024|90724827.0|None|DELIVERY ORDER||2026-06-29|2027-06-30",
-      "potential_amount": null,
-      "ticker": "GD"
-    },
-    "GD|W56HZV24F0155": {
-      "award_amount": 210389367.0,
-      "award_id": "W56HZV24F0155",
-      "award_type": "DELIVERY ORDER",
-      "description": "STRYKER WHOLESALE SUPPLY PBL- FUNDING OP1 TASK ORDER FOR FY24.",
-      "detected_date": "2026-12-16",
-      "fingerprint": "GD|W56HZV24F0155|210389367.0|None|DELIVERY ORDER||2024-03-01|2030-02-28",
-      "potential_amount": null,
-      "ticker": "GD"
-    },
-    "LDOS|75N91018F00077": {
-      "award_amount": 53523069.02,
-      "award_id": "75N91018F00077",
-      "award_type": "DELIVERY ORDER",
-      "description": "CELL-BASED IMMUNOTHERAPY PRODUCTS",
-      "detected_date": "2026-12-16",
-      "fingerprint": "LDOS|75N91018F00077|53523069.02|None|DELIVERY ORDER||2018-09-24|2029-08-29",
-      "potential_amount": null,
-      "ticker": "LDOS"
-    },
-    "LDOS|HHSF223200950007I": {
-      "award_amount": 0.0,
-      "award_id": "HHSF223200950007I",
-      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
-      "description": "ENTERPRISE SYSTEM LIFECYCLE MANAGEMENT SUPPORT",
-      "detected_date": "2026-12-16",
-      "fingerprint": "LDOS|HHSF223200950007I|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2009-07-09|",
-      "potential_amount": null,
-      "ticker": "LDOS"
     }
   }
 }

@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "events": {
-    "ETN|2026-12-14": {
-      "award_date": "2026-12-14",
-      "fingerprint": "ETN|2026-12-14|9717.82|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
-      "last_seen_utc": "2026-12-16T21:57:19.289498+00:00",
-      "projected_peak_pct_90d": 38.449819760360114,
-      "ticker": "ETN"
+    "BAH|2026-12-15": {
+      "award_date": "2026-12-15",
+      "fingerprint": "BAH|2026-12-15|286579.05|2|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-17T18:28:23.174625+00:00",
+      "projected_peak_pct_90d": 42.337852623525805,
+      "ticker": "BAH"
     },
-    "PSN|2026-12-14": {
-      "award_date": "2026-12-14",
-      "fingerprint": "PSN|2026-12-14|0.00|2|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
-      "last_seen_utc": "2026-12-16T21:57:19.325040+00:00",
-      "projected_peak_pct_90d": 38.319744760775926,
-      "ticker": "PSN"
+    "SATL|2026-12-15": {
+      "award_date": "2026-12-15",
+      "fingerprint": "SATL|2026-12-15|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-17T18:28:23.194335+00:00",
+      "projected_peak_pct_90d": 84.37161790868468,
+      "ticker": "SATL"
     }
   }
 }
