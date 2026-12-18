@@ -1,25 +1,195 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "events": {
-    "ACN|12314418F0020": {
-      "award_amount": 369449537.76,
-      "award_id": "12314418F0020",
+    "ACN|70B04C23F00000074": {
+      "award_amount": 294116193.08,
+      "award_id": "70B04C23F00000074",
       "award_type": "DELIVERY ORDER",
-      "description": "USDA ENTERPRISE-SCALE FEDRAMP CERTIFIED CLOUD HOSTING SERVICES.  IGF::OT::IGF",
-      "detected_date": "2026-12-17",
-      "fingerprint": "ACN|12314418F0020|369449537.76|None|DELIVERY ORDER||2017-09-19|2027-05-31",
+      "description": "CBP'S DATA CENTER SUPPORT SERVICES (DCSS).",
+      "detected_date": "2026-12-18",
+      "fingerprint": "ACN|70B04C23F00000074|294116193.08|None|DELIVERY ORDER||2023-01-25|2027-01-26",
       "potential_amount": null,
       "ticker": "ACN"
     },
-    "BAH|47QFCA24F0003": {
-      "award_amount": 324856022.0,
-      "award_id": "47QFCA24F0003",
+    "ACN|89303026FIM000188": {
+      "award_amount": 93259182.22,
+      "award_id": "89303026FIM000188",
+      "award_type": "BPA CALL",
+      "description": "BLANKET PURCHASE AGREEMENT (BPA) ORDER FOR CHIEF INFORMATION OFFICER (CIO) BUSINESS OPERATIONS SUPPORT SERVICES (CBOSS) 2.0. ORDER LEVEL MATERIALS (OLM)",
+      "detected_date": "2026-12-18",
+      "fingerprint": "ACN|89303026FIM000188|93259182.22|None|BPA CALL||2025-12-18|2027-12-17",
+      "potential_amount": null,
+      "ticker": "ACN"
+    },
+    "ACN|89303026FIM000213": {
+      "award_amount": 55886847.61,
+      "award_id": "89303026FIM000213",
+      "award_type": "BPA CALL",
+      "description": "BLANKET PURCHASE AGREEMENT (BPA) ORDER FOR EITS OPERATIONS, SHARED SERVICES AND MODERNIZATION PROJECTS",
+      "detected_date": "2026-12-18",
+      "fingerprint": "ACN|89303026FIM000213|55886847.61|None|BPA CALL||2026-08-19|2032-07-27",
+      "potential_amount": null,
+      "ticker": "ACN"
+    },
+    "BAH|47HAA022F0006": {
+      "award_amount": 53440687.88,
+      "award_id": "47HAA022F0006",
       "award_type": "DELIVERY ORDER",
-      "description": "SPACE SYSTEMS COMMAND (SSC) GROUND SYSTEMS ENGINEERING AND INTEGRATION SUPPORT (GSIS) TASK ORDER AWARD.",
-      "detected_date": "2026-12-17",
-      "fingerprint": "BAH|47QFCA24F0003|324856022.0|None|DELIVERY ORDER||2023-11-07|2027-11-06",
+      "description": "CAPITAL PLANNING AND INVESTMENT CONTROL (CPIC) PROJECT MANAGEMENT OFFICE (PMO) SUPPORT SERVICES",
+      "detected_date": "2026-12-18",
+      "fingerprint": "BAH|47HAA022F0006|53440687.88|None|DELIVERY ORDER||2021-11-09|2027-07-08",
       "potential_amount": null,
       "ticker": "BAH"
+    },
+    "BA|N6893624F0378": {
+      "award_amount": 69151010.19,
+      "award_id": "N6893624F0378",
+      "award_type": "DELIVERY ORDER",
+      "description": "CIDD27 SYSTEM CONFIGURATION SET ORDER",
+      "detected_date": "2026-12-18",
+      "fingerprint": "BA|N6893624F0378|69151010.19|None|DELIVERY ORDER||2024-05-01|2026-03-31",
+      "potential_amount": null,
+      "ticker": "BA"
+    },
+    "BA|N6893626F5003": {
+      "award_amount": 126829081.99,
+      "award_id": "N6893626F5003",
+      "award_type": "DELIVERY ORDER",
+      "description": "F/A-18 AND EA-18G FISCAL YEAR 2026 CAPABILITY DEVELOPMENT SYSTEM CONFIGURATION SETS (SCS) SUPPORT",
+      "detected_date": "2026-12-18",
+      "fingerprint": "BA|N6893626F5003|126829081.99|None|DELIVERY ORDER||2025-12-22|2027-09-30",
+      "potential_amount": null,
+      "ticker": "BA"
+    },
+    "CACI|47QFCA21F0087": {
+      "award_amount": 838701344.59,
+      "award_id": "47QFCA21F0087",
+      "award_type": "DELIVERY ORDER",
+      "description": "SPECIAL OPERATIONS FORCES EMERGING THREATS OPERATIONS AND PLANNING SUPPORT",
+      "detected_date": "2026-12-18",
+      "fingerprint": "CACI|47QFCA21F0087|838701344.59|None|DELIVERY ORDER||2021-09-30|2027-03-28",
+      "potential_amount": null,
+      "ticker": "CACI"
+    },
+    "ETN|N0038324DAU01": {
+      "award_amount": 0.0,
+      "award_id": "N0038324DAU01",
+      "award_type": "INDEFINITE DELIVERY / REQUIREMENTS",
+      "description": "BLOWER,ENGINE,EAPS",
+      "detected_date": "2026-12-18",
+      "fingerprint": "ETN|N0038324DAU01|0.0|None|INDEFINITE DELIVERY / REQUIREMENTS||2023-12-19|",
+      "potential_amount": null,
+      "ticker": "ETN"
+    },
+    "GD|19AQMM18C0185": {
+      "award_amount": 1850779727.3,
+      "award_id": "19AQMM18C0185",
+      "award_type": "DEFINITIVE CONTRACT",
+      "description": "GLOBAL SECURITY ENGINEERING&SUPPLY CHAIN SERVICES.",
+      "detected_date": "2026-12-18",
+      "fingerprint": "GD|19AQMM18C0185|1850779727.3|None|DEFINITIVE CONTRACT||2019-06-19|2029-08-07",
+      "potential_amount": null,
+      "ticker": "GD"
+    },
+    "LDOS|47QFCA22F0051": {
+      "award_amount": 1053796911.08,
+      "award_id": "47QFCA22F0051",
+      "award_type": "DELIVERY ORDER",
+      "description": "THE PURPOSE OF THIS TO IS TO PROVIDE RESEARCH, DESIGN, DEVELOPMENT, INTEGRATION, T&E, INITIAL FIELDING AND OPERATION, LOGISTICS, MAINTENANCE, SUSTAINMENT, AND TRAINING FOR APPLICABLE C5ISR SYSTEMS.",
+      "detected_date": "2026-12-18",
+      "fingerprint": "LDOS|47QFCA22F0051|1053796911.08|None|DELIVERY ORDER||2022-09-14|2027-09-13",
+      "potential_amount": null,
+      "ticker": "LDOS"
+    },
+    "LDOS|47QFMA22F0002": {
+      "award_amount": 84763254.03,
+      "award_id": "47QFMA22F0002",
+      "award_type": "DELIVERY ORDER",
+      "description": "HHS BARDA ENTERPRISE IT SUPPORT",
+      "detected_date": "2026-12-18",
+      "fingerprint": "LDOS|47QFMA22F0002|84763254.03|None|DELIVERY ORDER||2021-12-20|2031-08-19",
+      "potential_amount": null,
+      "ticker": "LDOS"
+    },
+    "LDOS|693KA921D00008": {
+      "award_amount": 1849357526.14,
+      "award_id": "693KA921D00008",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "CONTRACT TO PROVIDE ENGINEERING AND TECHNICAL SUPPORT SERVICES AS REQUIRED TO VARIOUS FAA ORGANIZATIONS.",
+      "detected_date": "2026-12-18",
+      "fingerprint": "LDOS|693KA921D00008|1849357526.14|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2020-12-08|",
+      "potential_amount": null,
+      "ticker": "LDOS"
+    },
+    "LDOS|70B04C23F00001108": {
+      "award_amount": 69189799.01,
+      "award_id": "70B04C23F00001108",
+      "award_type": "DELIVERY ORDER",
+      "description": "TO PROVIDE CYBER SECURITY SOC SUPPORT SERVICES WITH CBP.",
+      "detected_date": "2026-12-18",
+      "fingerprint": "LDOS|70B04C23F00001108|69189799.01|None|DELIVERY ORDER||2023-09-24|2025-09-23",
+      "potential_amount": null,
+      "ticker": "LDOS"
+    },
+    "LDOS|70RDND18D00000001": {
+      "award_amount": 0.0,
+      "award_id": "70RDND18D00000001",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "IGF::OT::IGF IDIQ CONTRACT FOR RADIATION PORTAL MONITOR REPLACEMENT PROGRAM (RPM/RP) SUPPLIES, TRAINING MATERIAL AND SERVICES.",
+      "detected_date": "2026-12-18",
+      "fingerprint": "LDOS|70RDND18D00000001|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2018-09-07|",
+      "potential_amount": null,
+      "ticker": "LDOS"
+    },
+    "LDOS|DTFA0101CA0065CALL0001": {
+      "award_amount": 687957668.02,
+      "award_id": "DTFA0101CA0065CALL0001",
+      "award_type": "DELIVERY ORDER",
+      "description": "ADVANCED TECHNOLOGIES AND OCEANIC PROCEDURES (ATOP)",
+      "detected_date": "2026-12-18",
+      "fingerprint": "LDOS|DTFA0101CA0065CALL0001|687957668.02|None|DELIVERY ORDER||2001-06-18|2033-07-31",
+      "potential_amount": null,
+      "ticker": "LDOS"
+    },
+    "NOC|70Z03827DH0000001": {
+      "award_amount": 0.0,
+      "award_id": "70Z03827DH0000001",
+      "award_type": "INDEFINITE DELIVERY / REQUIREMENTS",
+      "description": "REPAIR SERVICES ON AVIONIC COMPONENTS AND ACCESSORIES USED ON THE HC-130J AIRCRAFT.",
+      "detected_date": "2026-12-18",
+      "fingerprint": "NOC|70Z03827DH0000001|0.0|None|INDEFINITE DELIVERY / REQUIREMENTS||2027-01-01|",
+      "potential_amount": null,
+      "ticker": "NOC"
+    },
+    "NOC|NNG15VE05D": {
+      "award_amount": 575225777.7,
+      "award_id": "NNG15VE05D",
+      "award_type": "DELIVERY ORDER",
+      "description": "JOINT POLAR SATELLITE SYSTEM-2 SPACECRAFT.  GD-300HP CORE SPACECRAFT INCLUDING ALL ASSOCIATED HARDWARE, SOFTWARE, SOURCE CODE, MAINTENANCE SYSTEM AND DOCUMENTATION FOR THE JPSS-2 SPACECRAFT MISSION.",
+      "detected_date": "2026-12-18",
+      "fingerprint": "NOC|NNG15VE05D|575225777.7|None|DELIVERY ORDER||2015-03-30|2028-04-30",
+      "potential_amount": null,
+      "ticker": "NOC"
+    },
+    "NOC|NNJ16GU21B": {
+      "award_amount": 4009825002.5,
+      "award_id": "NNJ16GU21B",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "IGF::OT::IGF ISS COMMERCIAL RESUPPLY SERVICES 2",
+      "detected_date": "2026-12-18",
+      "fingerprint": "NOC|NNJ16GU21B|4009825002.5|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2016-01-14|",
+      "potential_amount": null,
+      "ticker": "NOC"
+    },
+    "PSN|47QFCA23F0024": {
+      "award_amount": 553678839.16,
+      "award_id": "47QFCA23F0024",
+      "award_type": "DELIVERY ORDER",
+      "description": "BOLD VENTURE",
+      "detected_date": "2026-12-18",
+      "fingerprint": "PSN|47QFCA23F0024|553678839.16|None|DELIVERY ORDER||2023-04-27|2027-04-26",
+      "potential_amount": null,
+      "ticker": "PSN"
     }
   }
 }

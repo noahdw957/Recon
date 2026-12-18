@@ -1,7 +1,7 @@
 {
-  "last_successful_scan_date": "2026-12-17",
-  "last_fetch_start": "2026-12-15",
-  "last_success_utc": "2026-12-17T18:28:23.225249+00:00",
+  "last_successful_scan_date": "2026-12-18",
+  "last_fetch_start": "2026-12-16",
+  "last_success_utc": "2026-12-18T18:10:48.862090+00:00",
   "watermark_source": "acquisition_state_or_live_history",
   "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
   "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH"

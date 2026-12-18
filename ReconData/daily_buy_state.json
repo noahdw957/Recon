@@ -1,18 +1,25 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "events": {
-    "BAH|2026-12-15": {
-      "award_date": "2026-12-15",
-      "fingerprint": "BAH|2026-12-15|286579.05|2|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
-      "last_seen_utc": "2026-12-17T18:28:23.174625+00:00",
-      "projected_peak_pct_90d": 42.337852623525805,
-      "ticker": "BAH"
+    "DE|2026-12-16": {
+      "award_date": "2026-12-16",
+      "fingerprint": "DE|2026-12-16|470421.05|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-18T18:10:48.790567+00:00",
+      "projected_peak_pct_90d": 29.706676124530222,
+      "ticker": "DE"
     },
-    "SATL|2026-12-15": {
-      "award_date": "2026-12-15",
-      "fingerprint": "SATL|2026-12-15|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
-      "last_seen_utc": "2026-12-17T18:28:23.194335+00:00",
-      "projected_peak_pct_90d": 84.37161790868468,
+    "ETN|2026-12-16": {
+      "award_date": "2026-12-16",
+      "fingerprint": "ETN|2026-12-16|1373610.86|4|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-18T18:10:48.794774+00:00",
+      "projected_peak_pct_90d": 37.20393629778463,
+      "ticker": "ETN"
+    },
+    "SATL|2026-12-16": {
+      "award_date": "2026-12-16",
+      "fingerprint": "SATL|2026-12-16|27851.96|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-18T18:10:48.823489+00:00",
+      "projected_peak_pct_90d": 80.0307701385196,
       "ticker": "SATL"
     }
   }
