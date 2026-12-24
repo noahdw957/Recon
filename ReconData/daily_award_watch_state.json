@@ -1,143 +1,163 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "events": {
-    "ACN|140D0421F0253": {
-      "award_amount": 62855474.33,
-      "award_id": "140D0421F0253",
-      "award_type": "DELIVERY ORDER",
-      "description": "MINERALS REVENUE MANAGEMENT SUPPORT SYSTEM - OPERATIONS & MAINTENANCE (O&M) AND TRANSITION SERVICES",
-      "detected_date": "2026-12-23",
-      "fingerprint": "ACN|140D0421F0253|62855474.33|None|DELIVERY ORDER||2021-04-01|2027-09-30",
-      "potential_amount": null,
-      "ticker": "ACN"
-    },
-    "ACN|19AQMM25F7037": {
-      "award_amount": 140436012.0,
-      "award_id": "19AQMM25F7037",
-      "award_type": "BPA CALL",
-      "description": "ESTABLISH NEW CONSOLIDATION CALL ORDER UNDER ILMS ACCENTURE BPA 19AQMM23A0218 OF POOLS 1 THROUGH 8.",
-      "detected_date": "2026-12-23",
-      "fingerprint": "ACN|19AQMM25F7037|140436012.0|None|BPA CALL||2025-06-01|2027-05-31",
-      "potential_amount": null,
-      "ticker": "ACN"
-    },
-    "ACN|89303026FIM000188": {
-      "award_amount": 100131748.7,
-      "award_id": "89303026FIM000188",
-      "award_type": "BPA CALL",
-      "description": "BLANKET PURCHASE AGREEMENT (BPA) ORDER FOR CHIEF INFORMATION OFFICER (CIO) BUSINESS OPERATIONS SUPPORT SERVICES (CBOSS) 2.0. ORDER LEVEL MATERIALS (OLM)",
-      "detected_date": "2026-12-23",
-      "fingerprint": "ACN|89303026FIM000188|100131748.7|None|BPA CALL||2025-12-18|2027-12-17",
-      "potential_amount": null,
-      "ticker": "ACN"
-    },
-    "ACN|91003125C0013": {
-      "award_amount": 384542226.11,
-      "award_id": "91003125C0013",
+    "ACN|1331L520C13OS0005": {
+      "award_amount": 256529004.63,
+      "award_id": "1331L520C13OS0005",
       "award_type": "DEFINITIVE CONTRACT",
-      "description": "TITLE IV FINANCIAL AID ORIGINATION AND DISBURSEMENT (TIVOD) SYSTEMS AND CUSTOMER SERVICE TRANSITION SERVICES",
-      "detected_date": "2026-12-23",
-      "fingerprint": "ACN|91003125C0013|384542226.11|None|DEFINITIVE CONTRACT||2025-08-01|2031-07-31",
+      "description": "BUSINESS APPLICATIONS SOLUTION (BAS)",
+      "detected_date": "2026-12-24",
+      "fingerprint": "ACN|1331L520C13OS0005|256529004.63|None|DEFINITIVE CONTRACT||2020-04-24|2027-09-30",
       "potential_amount": null,
       "ticker": "ACN"
     },
-    "BAH|47QFSA23F0008": {
-      "award_amount": 56743544.34,
-      "award_id": "47QFSA23F0008",
+    "ACN|205AE926F00106": {
+      "award_amount": 143542071.99,
+      "award_id": "205AE926F00106",
       "award_type": "DELIVERY ORDER",
-      "description": "C4ISR TECHNICAL ENGINEERING RESEARCH AND SUSTAINMENT SUPPORT",
-      "detected_date": "2026-12-23",
-      "fingerprint": "BAH|47QFSA23F0008|56743544.34|None|DELIVERY ORDER||2023-01-01|2027-12-31",
+      "description": "INTEGRATED ENTERPRISE PORTALS (IEP) 1.5 BRIDGE",
+      "detected_date": "2026-12-24",
+      "fingerprint": "ACN|205AE926F00106|143542071.99|None|DELIVERY ORDER||2026-08-15|2027-08-14",
+      "potential_amount": null,
+      "ticker": "ACN"
+    },
+    "ACN|91003119F0003": {
+      "award_amount": 943054260.01,
+      "award_id": "91003119F0003",
+      "award_type": "DELIVERY ORDER",
+      "description": "THIS TASK ORDER IS FOR AN ENTERPRISE-WIDE DIGITAL AND CUSTOMER CARE PLATFORMS AND SERVICES SOLUTION (ENTERPRISE-WIDE DIGITAL AND CUSTOMER CARE SOLUTION, AKA EWDCCPS, AKA DCC) THAT WILL ENABLE AN FSA-BRANDED OMNI-CHANNEL ENGAGEMENT APPROACH LED BY A MOBILE-FIRST, MOBILE-COMPLETE, AND MOBILE-CONTINUOUS DIGITAL PLATFORM SUPPORTING THE COMPLETE LIFECYCLE OF STUDENT FINANCING.",
+      "detected_date": "2026-12-24",
+      "fingerprint": "ACN|91003119F0003|943054260.01|None|DELIVERY ORDER||2019-02-20|2027-02-19",
+      "potential_amount": null,
+      "ticker": "ACN"
+    },
+    "BAH|47QDCB22F0006": {
+      "award_amount": 194717141.83,
+      "award_id": "47QDCB22F0006",
+      "award_type": "BPA CALL",
+      "description": "FAS CLOUD SERVICES SUPPORT",
+      "detected_date": "2026-12-24",
+      "fingerprint": "BAH|47QDCB22F0006|194717141.83|None|BPA CALL||2022-04-01|2027-03-31",
       "potential_amount": null,
       "ticker": "BAH"
     },
-    "GD|SPRWA126D0004": {
-      "award_amount": 0.0,
-      "award_id": "SPRWA126D0004",
-      "award_type": "INDEFINITE DELIVERY / REQUIREMENTS",
-      "description": "F-16 20MM TRANSFER UNIT",
-      "detected_date": "2026-12-23",
-      "fingerprint": "GD|SPRWA126D0004|0.0|None|INDEFINITE DELIVERY / REQUIREMENTS||2026-07-28|",
+    "BAH|47QFCA23F0047": {
+      "award_amount": 259026061.01,
+      "award_id": "47QFCA23F0047",
+      "award_type": "DELIVERY ORDER",
+      "description": "AWARD OF DSCU ICB TO SUPPORT THE MISSION SETS AND PROGRAMS.",
+      "detected_date": "2026-12-24",
+      "fingerprint": "BAH|47QFCA23F0047|259026061.01|None|DELIVERY ORDER||2023-09-08|2028-09-30",
+      "potential_amount": null,
+      "ticker": "BAH"
+    },
+    "BAH|47QFCA24F0037": {
+      "award_amount": 986082770.59,
+      "award_id": "47QFCA24F0037",
+      "award_type": "DELIVERY ORDER",
+      "description": "SERVICE SOLUTIONS FOR MODERNIZATION ANALYSIS READINESS CAPABILITY THREAT AND TRAINING SSMARTT",
+      "detected_date": "2026-12-24",
+      "fingerprint": "BAH|47QFCA24F0037|986082770.59|None|DELIVERY ORDER||2024-09-10|2027-09-09",
+      "potential_amount": null,
+      "ticker": "BAH"
+    },
+    "BAH|47QFRA24F0006": {
+      "award_amount": 721326845.87,
+      "award_id": "47QFRA24F0006",
+      "award_type": "DELIVERY ORDER",
+      "description": "CDM DEFEND GROUP BD  BRIDGE TASK ORDER",
+      "detected_date": "2026-12-24",
+      "fingerprint": "BAH|47QFRA24F0006|721326845.87|None|DELIVERY ORDER||2024-05-01|2027-04-30",
+      "potential_amount": null,
+      "ticker": "BAH"
+    },
+    "CACI|47QFCA21F0087": {
+      "award_amount": 839203213.59,
+      "award_id": "47QFCA21F0087",
+      "award_type": "DELIVERY ORDER",
+      "description": "SPECIAL OPERATIONS FORCES EMERGING THREATS OPERATIONS AND PLANNING SUPPORT",
+      "detected_date": "2026-12-24",
+      "fingerprint": "CACI|47QFCA21F0087|839203213.59|None|DELIVERY ORDER||2021-09-30|2027-03-28",
+      "potential_amount": null,
+      "ticker": "CACI"
+    },
+    "GD|47QFCA24F0007": {
+      "award_amount": 218562614.0,
+      "award_id": "47QFCA24F0007",
+      "award_type": "DELIVERY ORDER",
+      "description": "TECHNICAL SUPPORT SERVICES TSS",
+      "detected_date": "2026-12-24",
+      "fingerprint": "GD|47QFCA24F0007|218562614.0|None|DELIVERY ORDER||2023-12-18|2027-06-17",
       "potential_amount": null,
       "ticker": "GD"
     },
-    "IBM|36C10B23F0039": {
-      "award_amount": 384679379.72,
-      "award_id": "36C10B23F0039",
-      "award_type": "DELIVERY ORDER",
-      "description": "SUSTAINMENT, ENHANCEMENT AND TRANSITION SUPPORT OF VAS ENTERPRISE CORE HR SOLUTION - HRSMART.  THE CONTRACTOR WILL ENSURE ALIGNMENT WITH THE FEDERAL HUMAN CAPITAL BUSINESS REFERENCE MODEL AND FUNCTIONALITY SUPPORTED IAW VA OIT GUIDANCE AND POLICY.",
-      "detected_date": "2026-12-23",
-      "fingerprint": "IBM|36C10B23F0039|384679379.72|None|DELIVERY ORDER||2023-01-01|2027-12-31",
-      "potential_amount": null,
-      "ticker": "IBM"
-    },
-    "LDOS|28321322FDS030130": {
-      "award_amount": 1309898949.77,
-      "award_id": "28321322FDS030130",
-      "award_type": "DELIVERY ORDER",
-      "description": "ITSSC TASK ORDER FOR SYSTEMS",
-      "detected_date": "2026-12-23",
-      "fingerprint": "LDOS|28321322FDS030130|1309898949.77|None|DELIVERY ORDER||2022-06-30|2027-09-28",
+    "LDOS|29FTC121F0002": {
+      "award_amount": 96951301.01,
+      "award_id": "29FTC121F0002",
+      "award_type": "BPA CALL",
+      "description": "SENTINEL NETWORK SERVICES",
+      "detected_date": "2026-12-24",
+      "fingerprint": "LDOS|29FTC121F0002|96951301.01|None|BPA CALL||2020-12-01|2027-11-30",
       "potential_amount": null,
       "ticker": "LDOS"
     },
-    "LDOS|47QFCA21C0002": {
-      "award_amount": 1168544314.2,
-      "award_id": "47QFCA21C0002",
-      "award_type": "DEFINITIVE CONTRACT",
-      "description": "MILITARY AND FAMILY LIFE COUNSELING. REQUIREMENT FOR WORLDWIDE NON MEDICAL CONFIDENTIAL COUNSELING SERVICES.",
-      "detected_date": "2026-12-23",
-      "fingerprint": "LDOS|47QFCA21C0002|1168544314.2|None|DEFINITIVE CONTRACT||2021-02-01|2027-07-31",
+    "LDOS|693KA921D00008": {
+      "award_amount": 1852928264.11,
+      "award_id": "693KA921D00008",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "CONTRACT TO PROVIDE ENGINEERING AND TECHNICAL SUPPORT SERVICES AS REQUIRED TO VARIOUS FAA ORGANIZATIONS.",
+      "detected_date": "2026-12-24",
+      "fingerprint": "LDOS|693KA921D00008|1852928264.11|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2020-12-08|",
       "potential_amount": null,
       "ticker": "LDOS"
     },
-    "LDOS|47QFCA22F0051": {
-      "award_amount": 1056510671.08,
-      "award_id": "47QFCA22F0051",
-      "award_type": "DELIVERY ORDER",
-      "description": "THE PURPOSE OF THIS TO IS TO PROVIDE RESEARCH, DESIGN, DEVELOPMENT, INTEGRATION, T&E, INITIAL FIELDING AND OPERATION, LOGISTICS, MAINTENANCE, SUSTAINMENT, AND TRAINING FOR APPLICABLE C5ISR SYSTEMS.",
-      "detected_date": "2026-12-23",
-      "fingerprint": "LDOS|47QFCA22F0051|1056510671.08|None|DELIVERY ORDER||2022-09-14|2027-09-13",
+    "LDOS|DTRT5712D30004": {
+      "award_amount": 0.0,
+      "award_id": "DTRT5712D30004",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "TRAFFIC MANAGEMENT INFRASTRUCTURE SYSTEMS (TMIS)",
+      "detected_date": "2026-12-24",
+      "fingerprint": "LDOS|DTRT5712D30004|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2011-12-08|",
       "potential_amount": null,
       "ticker": "LDOS"
     },
-    "LDOS|693KA721C00014": {
-      "award_amount": 977778549.48,
-      "award_id": "693KA721C00014",
-      "award_type": "DEFINITIVE CONTRACT",
-      "description": "THE PURPOSE OF THIS CONTRACT IS TO ENHANCE AND MAINTAIN THE EN ROUTE AUTOMATION AND MODERNIZATION (ERAM), INCLUDING THE EN ROUTE INFORMATION DISPLAY SYSTEM (ERIDS), AND TO PRODUCE, IMPLEMENT, AND PROVIDE SUPPORT FOR A LIMITED NUMBER OF ERAM/ERIDS SYS",
-      "detected_date": "2026-12-23",
-      "fingerprint": "LDOS|693KA721C00014|977778549.48|None|DEFINITIVE CONTRACT||2021-06-15|2041-05-24",
+    "LDOS|HHSP23337001": {
+      "award_amount": 76599883.82,
+      "award_id": "HHSP23337001",
+      "award_type": "BPA CALL",
+      "description": "NEXT GENERATION IT SERVICES (NGITS) ENGINEERING TASK ORDER SERVICES",
+      "detected_date": "2026-12-24",
+      "fingerprint": "LDOS|HHSP23337001|76599883.82|None|BPA CALL||2018-01-31|2027-01-31",
       "potential_amount": null,
       "ticker": "LDOS"
     },
-    "LDOS|75F40119F80441": {
-      "award_amount": 108782697.87,
-      "award_id": "75F40119F80441",
-      "award_type": "DELIVERY ORDER",
-      "description": "THE PURPOSE OF THIS AWARD IS TO PROVIDE COMPLIANCE ACTIVITY ENHANCEMENT, IMPORTS ENHANCEMENT, OPERATIONS AND MAINTENANCE, AND PROGRAM MANAGEMENT.",
-      "detected_date": "2026-12-23",
-      "fingerprint": "LDOS|75F40119F80441|108782697.87|None|DELIVERY ORDER||2019-09-19|2022-03-18",
-      "potential_amount": null,
-      "ticker": "LDOS"
-    },
-    "NOC|FA862018C1000": {
-      "award_amount": 565905655.0,
-      "award_id": "FA862018C1000",
-      "award_type": "DEFINITIVE CONTRACT",
-      "description": "GLOBAL HAWK FMS JAPAN",
-      "detected_date": "2026-12-23",
-      "fingerprint": "NOC|FA862018C1000|565905655.0|None|DEFINITIVE CONTRACT||2017-10-05|2026-12-31",
+    "NOC|80MSFC20D0008": {
+      "award_amount": 1574856690.89,
+      "award_id": "80MSFC20D0008",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "SPACE LAUNCH SYSTEM (SLS) BOOSTER PRODUCTION AND OPERATIONS CONTRACT (BPOC)",
+      "detected_date": "2026-12-24",
+      "fingerprint": "NOC|80MSFC20D0008|1574856690.89|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2020-06-29|",
       "potential_amount": null,
       "ticker": "NOC"
     },
-    "NOC|HQ085621D0001": {
-      "award_amount": 0.0,
-      "award_id": "HQ085621D0001",
-      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
-      "description": "BOOST VEHICLES, SPARES, BOOST VEHICLE MAINTENANCE AND SUSTAINMENT",
-      "detected_date": "2026-12-23",
-      "fingerprint": "NOC|HQ085621D0001|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2021-09-03|",
+    "NOC|DTFAWA17C00023": {
+      "award_amount": 55780167.27,
+      "award_id": "DTFAWA17C00023",
+      "award_type": "DEFINITIVE CONTRACT",
+      "description": "IGF::OT::IGF NORTHRUP GRUMMAN MISSION SYSTEMS (NGMS)SUPPORT FOR RAPID DEPLOYMENT VOICE SWITCH IIA (RDVS IIA), ENHANCED TERMINAL VOICE SWITCH (ETVS) OR SMALL TOWER VOICE SWITCH (STVS).",
+      "detected_date": "2026-12-24",
+      "fingerprint": "NOC|DTFAWA17C00023|55780167.27|None|DEFINITIVE CONTRACT||2017-06-08|2027-06-08",
+      "potential_amount": null,
+      "ticker": "NOC"
+    },
+    "NOC|N0001923F2625": {
+      "award_amount": 490263593.3,
+      "award_id": "N0001923F2625",
+      "award_type": "DELIVERY ORDER",
+      "description": "D6 TCID HARDWARE DEVELOPMENT COCKPIT REDESIGN PHASE 2",
+      "detected_date": "2026-12-24",
+      "fingerprint": "NOC|N0001923F2625|490263593.3|None|DELIVERY ORDER||2023-09-12|2030-02-01",
       "potential_amount": null,
       "ticker": "NOC"
     }

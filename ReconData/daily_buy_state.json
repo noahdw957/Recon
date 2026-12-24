@@ -1,40 +1,12 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "events": {
-    "BAH|2026-12-21": {
-      "award_date": "2026-12-21",
-      "fingerprint": "BAH|2026-12-21|5063305.79|5|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
-      "last_seen_utc": "2026-12-23T20:06:37.858478+00:00",
-      "projected_peak_pct_90d": 43.41279880585702,
-      "ticker": "BAH"
-    },
-    "CACI|2026-12-21": {
-      "award_date": "2026-12-21",
-      "fingerprint": "CACI|2026-12-21|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
-      "last_seen_utc": "2026-12-23T20:06:37.864810+00:00",
-      "projected_peak_pct_90d": 37.9450700059716,
-      "ticker": "CACI"
-    },
-    "ETN|2026-12-21": {
-      "award_date": "2026-12-21",
-      "fingerprint": "ETN|2026-12-21|18940.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
-      "last_seen_utc": "2026-12-23T20:06:37.871032+00:00",
-      "projected_peak_pct_90d": 38.564093192409324,
-      "ticker": "ETN"
-    },
-    "HON|2026-12-21": {
-      "award_date": "2026-12-21",
-      "fingerprint": "HON|2026-12-21|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
-      "last_seen_utc": "2026-12-23T20:06:37.889836+00:00",
-      "projected_peak_pct_90d": 26.95274362829354,
-      "ticker": "HON"
-    },
-    "TXT|2026-12-21": {
-      "award_date": "2026-12-21",
-      "fingerprint": "TXT|2026-12-21|6868.03|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
-      "last_seen_utc": "2026-12-23T20:06:37.914796+00:00",
-      "projected_peak_pct_90d": 29.784466258170355,
-      "ticker": "TXT"
+    "SATL|2026-12-22": {
+      "award_date": "2026-12-22",
+      "fingerprint": "SATL|2026-12-22|0.00|3|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-24T19:44:01.991168+00:00",
+      "projected_peak_pct_90d": 97.60700594639135,
+      "ticker": "SATL"
     }
   }
 }
