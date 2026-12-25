@@ -1,165 +1,85 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "events": {
-    "ACN|1331L520C13OS0005": {
-      "award_amount": 256529004.63,
-      "award_id": "1331L520C13OS0005",
-      "award_type": "DEFINITIVE CONTRACT",
-      "description": "BUSINESS APPLICATIONS SOLUTION (BAS)",
-      "detected_date": "2026-12-24",
-      "fingerprint": "ACN|1331L520C13OS0005|256529004.63|None|DEFINITIVE CONTRACT||2020-04-24|2027-09-30",
-      "potential_amount": null,
-      "ticker": "ACN"
-    },
-    "ACN|205AE926F00106": {
-      "award_amount": 143542071.99,
-      "award_id": "205AE926F00106",
+    "BAH|47QFCA26F0018": {
+      "award_amount": 268987456.0,
+      "award_id": "47QFCA26F0018",
       "award_type": "DELIVERY ORDER",
-      "description": "INTEGRATED ENTERPRISE PORTALS (IEP) 1.5 BRIDGE",
-      "detected_date": "2026-12-24",
-      "fingerprint": "ACN|205AE926F00106|143542071.99|None|DELIVERY ORDER||2026-08-15|2027-08-14",
-      "potential_amount": null,
-      "ticker": "ACN"
-    },
-    "ACN|91003119F0003": {
-      "award_amount": 943054260.01,
-      "award_id": "91003119F0003",
-      "award_type": "DELIVERY ORDER",
-      "description": "THIS TASK ORDER IS FOR AN ENTERPRISE-WIDE DIGITAL AND CUSTOMER CARE PLATFORMS AND SERVICES SOLUTION (ENTERPRISE-WIDE DIGITAL AND CUSTOMER CARE SOLUTION, AKA EWDCCPS, AKA DCC) THAT WILL ENABLE AN FSA-BRANDED OMNI-CHANNEL ENGAGEMENT APPROACH LED BY A MOBILE-FIRST, MOBILE-COMPLETE, AND MOBILE-CONTINUOUS DIGITAL PLATFORM SUPPORTING THE COMPLETE LIFECYCLE OF STUDENT FINANCING.",
-      "detected_date": "2026-12-24",
-      "fingerprint": "ACN|91003119F0003|943054260.01|None|DELIVERY ORDER||2019-02-20|2027-02-19",
-      "potential_amount": null,
-      "ticker": "ACN"
-    },
-    "BAH|47QDCB22F0006": {
-      "award_amount": 194717141.83,
-      "award_id": "47QDCB22F0006",
-      "award_type": "BPA CALL",
-      "description": "FAS CLOUD SERVICES SUPPORT",
-      "detected_date": "2026-12-24",
-      "fingerprint": "BAH|47QDCB22F0006|194717141.83|None|BPA CALL||2022-04-01|2027-03-31",
+      "description": "THE PURPOSE OF THIS CONTRACT ACTION IS TO AWARD AND INCREMENTALLY FUND THE ENTERPRISE MACHINE LEARNING ANALYTICS AND PERSISTENT SERVICES 3 (EMAPS 3) TASK ORDER.",
+      "detected_date": "2026-12-25",
+      "fingerprint": "BAH|47QFCA26F0018|268987456.0|None|DELIVERY ORDER||2026-06-15|2027-06-14",
       "potential_amount": null,
       "ticker": "BAH"
     },
-    "BAH|47QFCA23F0047": {
-      "award_amount": 259026061.01,
-      "award_id": "47QFCA23F0047",
+    "BAH|47QFSA23F0008": {
+      "award_amount": 56744730.26,
+      "award_id": "47QFSA23F0008",
       "award_type": "DELIVERY ORDER",
-      "description": "AWARD OF DSCU ICB TO SUPPORT THE MISSION SETS AND PROGRAMS.",
-      "detected_date": "2026-12-24",
-      "fingerprint": "BAH|47QFCA23F0047|259026061.01|None|DELIVERY ORDER||2023-09-08|2028-09-30",
+      "description": "C4ISR TECHNICAL ENGINEERING RESEARCH AND SUSTAINMENT SUPPORT",
+      "detected_date": "2026-12-25",
+      "fingerprint": "BAH|47QFSA23F0008|56744730.26|None|DELIVERY ORDER||2023-01-01|2027-12-31",
       "potential_amount": null,
       "ticker": "BAH"
     },
-    "BAH|47QFCA24F0037": {
-      "award_amount": 986082770.59,
-      "award_id": "47QFCA24F0037",
+    "CACI|47QFRA24F0005": {
+      "award_amount": 992209049.92,
+      "award_id": "47QFRA24F0005",
       "award_type": "DELIVERY ORDER",
-      "description": "SERVICE SOLUTIONS FOR MODERNIZATION ANALYSIS READINESS CAPABILITY THREAT AND TRAINING SSMARTT",
-      "detected_date": "2026-12-24",
-      "fingerprint": "BAH|47QFCA24F0037|986082770.59|None|DELIVERY ORDER||2024-09-10|2027-09-09",
-      "potential_amount": null,
-      "ticker": "BAH"
-    },
-    "BAH|47QFRA24F0006": {
-      "award_amount": 721326845.87,
-      "award_id": "47QFRA24F0006",
-      "award_type": "DELIVERY ORDER",
-      "description": "CDM DEFEND GROUP BD  BRIDGE TASK ORDER",
-      "detected_date": "2026-12-24",
-      "fingerprint": "BAH|47QFRA24F0006|721326845.87|None|DELIVERY ORDER||2024-05-01|2027-04-30",
-      "potential_amount": null,
-      "ticker": "BAH"
-    },
-    "CACI|47QFCA21F0087": {
-      "award_amount": 839203213.59,
-      "award_id": "47QFCA21F0087",
-      "award_type": "DELIVERY ORDER",
-      "description": "SPECIAL OPERATIONS FORCES EMERGING THREATS OPERATIONS AND PLANNING SUPPORT",
-      "detected_date": "2026-12-24",
-      "fingerprint": "CACI|47QFCA21F0087|839203213.59|None|DELIVERY ORDER||2021-09-30|2027-03-28",
+      "description": "CDM DEFEND GROUP A  BRIDGE TASK ORDER",
+      "detected_date": "2026-12-25",
+      "fingerprint": "CACI|47QFRA24F0005|992209049.92|None|DELIVERY ORDER||2024-05-01|2027-04-30",
       "potential_amount": null,
       "ticker": "CACI"
     },
-    "GD|47QFCA24F0007": {
-      "award_amount": 218562614.0,
-      "award_id": "47QFCA24F0007",
+    "CACI|80TECH24CA002": {
+      "award_amount": 334643370.02,
+      "award_id": "80TECH24CA002",
+      "award_type": "DEFINITIVE CONTRACT",
+      "description": "NASA CONSOLIDATED APPLICATION AND PLATFORM SERVICES (NCAPS)",
+      "detected_date": "2026-12-25",
+      "fingerprint": "CACI|80TECH24CA002|334643370.02|None|DEFINITIVE CONTRACT||2024-07-03|2027-06-30",
+      "potential_amount": null,
+      "ticker": "CACI"
+    },
+    "GD|75FCMC19F0001": {
+      "award_amount": 140093514.0,
+      "award_id": "75FCMC19F0001",
       "award_type": "DELIVERY ORDER",
-      "description": "TECHNICAL SUPPORT SERVICES TSS",
-      "detected_date": "2026-12-24",
-      "fingerprint": "GD|47QFCA24F0007|218562614.0|None|DELIVERY ORDER||2023-12-18|2027-06-17",
+      "description": "AWARD OF HEALTHCARE FRAUD PREVENTION AND PARTNERSHIP(HPFF)TRUSTED THIRD PARTY (TTP)",
+      "detected_date": "2026-12-25",
+      "fingerprint": "GD|75FCMC19F0001|140093514.0|None|DELIVERY ORDER||2019-09-28|2027-12-27",
       "potential_amount": null,
       "ticker": "GD"
     },
-    "LDOS|29FTC121F0002": {
-      "award_amount": 96951301.01,
-      "award_id": "29FTC121F0002",
-      "award_type": "BPA CALL",
-      "description": "SENTINEL NETWORK SERVICES",
-      "detected_date": "2026-12-24",
-      "fingerprint": "LDOS|29FTC121F0002|96951301.01|None|BPA CALL||2020-12-01|2027-11-30",
-      "potential_amount": null,
-      "ticker": "LDOS"
-    },
-    "LDOS|693KA921D00008": {
-      "award_amount": 1852928264.11,
-      "award_id": "693KA921D00008",
-      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
-      "description": "CONTRACT TO PROVIDE ENGINEERING AND TECHNICAL SUPPORT SERVICES AS REQUIRED TO VARIOUS FAA ORGANIZATIONS.",
-      "detected_date": "2026-12-24",
-      "fingerprint": "LDOS|693KA921D00008|1852928264.11|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2020-12-08|",
-      "potential_amount": null,
-      "ticker": "LDOS"
-    },
-    "LDOS|DTRT5712D30004": {
-      "award_amount": 0.0,
-      "award_id": "DTRT5712D30004",
-      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
-      "description": "TRAFFIC MANAGEMENT INFRASTRUCTURE SYSTEMS (TMIS)",
-      "detected_date": "2026-12-24",
-      "fingerprint": "LDOS|DTRT5712D30004|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2011-12-08|",
-      "potential_amount": null,
-      "ticker": "LDOS"
-    },
-    "LDOS|HHSP23337001": {
-      "award_amount": 76599883.82,
-      "award_id": "HHSP23337001",
-      "award_type": "BPA CALL",
-      "description": "NEXT GENERATION IT SERVICES (NGITS) ENGINEERING TASK ORDER SERVICES",
-      "detected_date": "2026-12-24",
-      "fingerprint": "LDOS|HHSP23337001|76599883.82|None|BPA CALL||2018-01-31|2027-01-31",
-      "potential_amount": null,
-      "ticker": "LDOS"
-    },
-    "NOC|80MSFC20D0008": {
-      "award_amount": 1574856690.89,
-      "award_id": "80MSFC20D0008",
-      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
-      "description": "SPACE LAUNCH SYSTEM (SLS) BOOSTER PRODUCTION AND OPERATIONS CONTRACT (BPOC)",
-      "detected_date": "2026-12-24",
-      "fingerprint": "NOC|80MSFC20D0008|1574856690.89|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2020-06-29|",
-      "potential_amount": null,
-      "ticker": "NOC"
-    },
-    "NOC|DTFAWA17C00023": {
-      "award_amount": 55780167.27,
-      "award_id": "DTFAWA17C00023",
+    "HON|DENA0002839": {
+      "award_amount": 18237078982.17,
+      "award_id": "DENA0002839",
       "award_type": "DEFINITIVE CONTRACT",
-      "description": "IGF::OT::IGF NORTHRUP GRUMMAN MISSION SYSTEMS (NGMS)SUPPORT FOR RAPID DEPLOYMENT VOICE SWITCH IIA (RDVS IIA), ENHANCED TERMINAL VOICE SWITCH (ETVS) OR SMALL TOWER VOICE SWITCH (STVS).",
-      "detected_date": "2026-12-24",
-      "fingerprint": "NOC|DTFAWA17C00023|55780167.27|None|DEFINITIVE CONTRACT||2017-06-08|2027-06-08",
+      "description": "IGF::CL,CT::IGF MANAGEMENT AND OPERATION OF THE NATIONAL SECURITY CAMPUS -- CONTRACT NO. DE-NA0002839",
+      "detected_date": "2026-12-25",
+      "fingerprint": "HON|DENA0002839|18237078982.17|None|DEFINITIVE CONTRACT||2015-07-09|2030-09-30",
       "potential_amount": null,
-      "ticker": "NOC"
+      "ticker": "HON"
     },
-    "NOC|N0001923F2625": {
-      "award_amount": 490263593.3,
-      "award_id": "N0001923F2625",
+    "LDOS|47QFCA24F0039": {
+      "award_amount": 217931628.65,
+      "award_id": "47QFCA24F0039",
       "award_type": "DELIVERY ORDER",
-      "description": "D6 TCID HARDWARE DEVELOPMENT COCKPIT REDESIGN PHASE 2",
-      "detected_date": "2026-12-24",
-      "fingerprint": "NOC|N0001923F2625|490263593.3|None|DELIVERY ORDER||2023-09-12|2030-02-01",
+      "description": "ARMY GLOBAL UNIFIED NETWORK  INCREMENT 1",
+      "detected_date": "2026-12-25",
+      "fingerprint": "LDOS|47QFCA24F0039|217931628.65|None|DELIVERY ORDER||2024-09-06|2027-03-05",
       "potential_amount": null,
-      "ticker": "NOC"
+      "ticker": "LDOS"
+    },
+    "LDOS|80NSSC19D0001": {
+      "award_amount": 786645644.05,
+      "award_id": "80NSSC19D0001",
+      "award_type": "INDEFINITE DELIVERY / DEFINITE QUANTITY",
+      "description": "IT AND TELECOM - END USER AS A SERVICE: CONFERENCING, AV, HELPDESK, DESKSIDE SUPPORT, WORKSPACE, PRI. NASA END-USER SERVICES & TECHNOLOGIES (NEST)",
+      "detected_date": "2026-12-25",
+      "fingerprint": "LDOS|80NSSC19D0001|786645644.05|None|INDEFINITE DELIVERY / DEFINITE QUANTITY||2019-03-01|",
+      "potential_amount": null,
+      "ticker": "LDOS"
     }
   }
 }
