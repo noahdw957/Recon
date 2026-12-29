@@ -1,7 +1,7 @@
 {
-  "scan_utc": "2026-12-28T23:33:39.394845+00:00",
+  "scan_utc": "2026-12-29T21:09:33.622433+00:00",
   "scan_start": "2026-12-24",
-  "scan_end": "2026-12-28",
+  "scan_end": "2026-12-29",
   "watermark_source": "acquisition_state_or_live_history",
   "downloaded_rows_total": 0,
   "downloaded_positive": 0,
@@ -22,7 +22,7 @@
   "award_watch_queries": 184,
   "award_watch_queries_attempted": 184,
   "award_watch_queries_failed": 0,
-  "award_watch_rows": 6,
+  "award_watch_rows": 42,
   "new_award_watch_alerts": 0,
   "active_award_watch_alerts": 0,
   "status": "NO_MATCHED_PUBLIC_COMPANY_TRANSACTIONS"
