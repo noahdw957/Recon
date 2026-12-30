@@ -94,3 +94,4 @@ scan_utc,scan_start,scan_end,watermark_source,downloaded_rows_total,downloaded_p
 2026-12-25T19:24:29.540713+00:00,2026-12-23,2026-12-25,acquisition_state_or_live_history,22,23,0,32,92,46,22,8,2,2,0,0,0,0,OK,,184,184,0,51,8,8,OK
 2026-12-28T23:33:39.394845+00:00,2026-12-24,2026-12-28,acquisition_state_or_live_history,0,0,0,32,92,46,0,0,0,0,0,0,0,0,OK,,184,184,0,6,0,0,NO_MATCHED_PUBLIC_COMPANY_TRANSACTIONS
 2026-12-29T21:09:33.622433+00:00,2026-12-24,2026-12-29,acquisition_state_or_live_history,0,0,0,32,92,46,0,0,0,0,0,0,0,0,OK,,184,184,0,42,0,0,NO_MATCHED_PUBLIC_COMPANY_TRANSACTIONS
+2026-12-30T20:23:27.283504+00:00,2026-12-24,2026-12-30,acquisition_state_or_live_history,19,19,0,32,92,46,19,8,1,2,0,0,0,0,OK,,184,184,0,105,16,16,OK

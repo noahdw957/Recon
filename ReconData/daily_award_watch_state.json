@@ -1,4 +1,165 @@
 {
-  "date": "2026-12-29",
-  "events": {}
+  "date": "2026-12-30",
+  "events": {
+    "ACN|12314418F0020": {
+      "award_amount": 371776467.06,
+      "award_id": "12314418F0020",
+      "award_type": "DELIVERY ORDER",
+      "description": "USDA ENTERPRISE-SCALE FEDRAMP CERTIFIED CLOUD HOSTING SERVICES.  IGF::OT::IGF",
+      "detected_date": "2026-12-30",
+      "fingerprint": "ACN|12314418F0020|371776467.06|None|DELIVERY ORDER||2017-09-19|2027-05-31",
+      "potential_amount": null,
+      "ticker": "ACN"
+    },
+    "ACN|19AQMM25F7037": {
+      "award_amount": 140445772.94,
+      "award_id": "19AQMM25F7037",
+      "award_type": "BPA CALL",
+      "description": "ESTABLISH NEW CONSOLIDATION CALL ORDER UNDER ILMS ACCENTURE BPA 19AQMM23A0218 OF POOLS 1 THROUGH 8.",
+      "detected_date": "2026-12-30",
+      "fingerprint": "ACN|19AQMM25F7037|140445772.94|None|BPA CALL||2025-06-01|2027-05-31",
+      "potential_amount": null,
+      "ticker": "ACN"
+    },
+    "ACN|36C10D24F0021": {
+      "award_amount": 493984983.12,
+      "award_id": "36C10D24F0021",
+      "award_type": "DELIVERY ORDER",
+      "description": "VBA DGIB SUPPORT SERVICES PURCHASE",
+      "detected_date": "2026-12-30",
+      "fingerprint": "ACN|36C10D24F0021|493984983.12|None|DELIVERY ORDER||2023-12-30|2027-12-29",
+      "potential_amount": null,
+      "ticker": "ACN"
+    },
+    "BAH|75N99225F00001": {
+      "award_amount": 115768941.26,
+      "award_id": "75N99225F00001",
+      "award_type": "DELIVERY ORDER",
+      "description": "PROFESSIONAL, TECHNICAL, AND ADMINISTRATIVE SERVICES",
+      "detected_date": "2026-12-30",
+      "fingerprint": "BAH|75N99225F00001|115768941.26|None|DELIVERY ORDER||2025-06-20|2027-06-19",
+      "potential_amount": null,
+      "ticker": "BAH"
+    },
+    "BA|0001": {
+      "award_amount": 80643677.34,
+      "award_id": "0001",
+      "award_type": "DELIVERY ORDER",
+      "description": "B-52 CONECT LRIP ACAT II",
+      "detected_date": "2026-12-30",
+      "fingerprint": "BA|0001|80643677.34|None|DELIVERY ORDER||2013-02-12|2015-10-30",
+      "potential_amount": null,
+      "ticker": "BA"
+    },
+    "BA|0011": {
+      "award_amount": 125073898.02,
+      "award_id": "0011",
+      "award_type": "DELIVERY ORDER",
+      "description": "B-52 CONECT - ACAT II - LRIP LOT 2, FRP LOT 1",
+      "detected_date": "2026-12-30",
+      "fingerprint": "BA|0011|125073898.02|None|DELIVERY ORDER||2014-08-14|2023-01-31",
+      "potential_amount": null,
+      "ticker": "BA"
+    },
+    "BA|FA810719F0003": {
+      "award_amount": 60441042.17,
+      "award_id": "FA810719F0003",
+      "award_type": "DELIVERY ORDER",
+      "description": "B-52 ENGINEERING SERVICES",
+      "detected_date": "2026-12-30",
+      "fingerprint": "BA|FA810719F0003|60441042.17|None|DELIVERY ORDER||2018-12-20|2026-12-31",
+      "potential_amount": null,
+      "ticker": "BA"
+    },
+    "BA|FA810926DB003": {
+      "award_amount": 0.0,
+      "award_id": "FA810926DB003",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "KC-46 COMMERCIAL AIRCRAFT STRATEGIC PARTS EXCHANGE AND REPAIR",
+      "detected_date": "2026-12-30",
+      "fingerprint": "BA|FA810926DB003|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2026-07-01|",
+      "potential_amount": null,
+      "ticker": "BA"
+    },
+    "BA|FA862819F0001": {
+      "award_amount": 144115115.82,
+      "award_id": "FA862819F0001",
+      "award_type": "DELIVERY ORDER",
+      "description": "B-52 RADAR MODERNIZATION PROGRAM (RMP); DO GREEN",
+      "detected_date": "2026-12-30",
+      "fingerprint": "BA|FA862819F0001|144115115.82|None|DELIVERY ORDER||2018-11-28|2021-06-30",
+      "potential_amount": null,
+      "ticker": "BA"
+    },
+    "BA|SD04": {
+      "award_amount": 58094786.26,
+      "award_id": "SD04",
+      "award_type": "DELIVERY ORDER",
+      "description": "ACAT II B-52H 1760 INTERNAL WEAPONS BAY UPGRADE (IBWU) INCREMENT 1.2",
+      "detected_date": "2026-12-30",
+      "fingerprint": "BA|SD04|58094786.26|None|DELIVERY ORDER||2015-04-30|2020-04-30",
+      "potential_amount": null,
+      "ticker": "BA"
+    },
+    "ETN|FA810926DB010": {
+      "award_amount": 0.0,
+      "award_id": "FA810926DB010",
+      "award_type": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "description": "KC-46 COMMERCIAL AIRCRAFT STRATEGIC PARTS EXCHANGE AND REPAIR",
+      "detected_date": "2026-12-30",
+      "fingerprint": "ETN|FA810926DB010|0.0|None|INDEFINITE DELIVERY / INDEFINITE QUANTITY||2026-07-01|",
+      "potential_amount": null,
+      "ticker": "ETN"
+    },
+    "GD|47QFCA23F0040": {
+      "award_amount": 214548372.86,
+      "award_id": "47QFCA23F0040",
+      "award_type": "DELIVERY ORDER",
+      "description": "ST ELIZABETHS TECHNOLOGY SERVICES II  SETS II",
+      "detected_date": "2026-12-30",
+      "fingerprint": "GD|47QFCA23F0040|214548372.86|None|DELIVERY ORDER||2023-09-27|2028-09-30",
+      "potential_amount": null,
+      "ticker": "GD"
+    },
+    "GD|75FCMC19F0113": {
+      "award_amount": 137640137.0,
+      "award_id": "75FCMC19F0113",
+      "award_type": "DELIVERY ORDER",
+      "description": "PROGRAM INTEGRITY MODELING AND ANALYTIC SUPPORT CONTRACT",
+      "detected_date": "2026-12-30",
+      "fingerprint": "GD|75FCMC19F0113|137640137.0|None|DELIVERY ORDER||2019-09-25|2027-12-28",
+      "potential_amount": null,
+      "ticker": "GD"
+    },
+    "GD|SECHQ116C0032": {
+      "award_amount": 456930555.51,
+      "award_id": "SECHQ116C0032",
+      "award_type": "DEFINITIVE CONTRACT",
+      "description": "INFRASTRUCTURE SUPPORT SERVICES (ISS) IGF::OT::IGF",
+      "detected_date": "2026-12-30",
+      "fingerprint": "GD|SECHQ116C0032|456930555.51|None|DEFINITIVE CONTRACT||2016-02-01|2026-12-28",
+      "potential_amount": null,
+      "ticker": "GD"
+    },
+    "GD|W56HZV17C0067": {
+      "award_amount": 760771504.46,
+      "award_id": "W56HZV17C0067",
+      "award_type": "DEFINITIVE CONTRACT",
+      "description": "IGF::OT::IGF. FMS RELATED WORK DIRECTIVES FOR THE COUNTRIES OF AUSTRALIA, KSA AND KUWAIT WILL BE AWARDED AS PART OF THE BASE STS/SSTS CONTRACT.",
+      "detected_date": "2026-12-30",
+      "fingerprint": "GD|W56HZV17C0067|760771504.46|None|DEFINITIVE CONTRACT||2017-02-23|2026-09-30",
+      "potential_amount": null,
+      "ticker": "GD"
+    },
+    "IBM|36C10D23N0010": {
+      "award_amount": 489179818.61,
+      "award_id": "36C10D23N0010",
+      "award_type": "DELIVERY ORDER",
+      "description": "BENEFITS TRANSFORMATION PLATFORM",
+      "detected_date": "2026-12-30",
+      "fingerprint": "IBM|36C10D23N0010|489179818.61|None|DELIVERY ORDER||2023-04-15|2027-05-20",
+      "potential_amount": null,
+      "ticker": "IBM"
+    }
+  }
 }
