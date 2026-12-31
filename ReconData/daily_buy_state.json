@@ -1,4 +1,12 @@
 {
-  "date": "2026-12-30",
-  "events": {}
+  "date": "2026-12-31",
+  "events": {
+    "DE|2026-12-29": {
+      "award_date": "2026-12-29",
+      "fingerprint": "DE|2026-12-29|20.80|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+      "last_seen_utc": "2026-12-31T20:36:48.766461+00:00",
+      "projected_peak_pct_90d": 28.448413416731796,
+      "ticker": "DE"
+    }
+  }
 }
