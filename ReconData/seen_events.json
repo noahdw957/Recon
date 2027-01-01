@@ -719,6 +719,15 @@
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "PASS"
   },
+  "ACN|2026-12-30|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2027-01-01T20:55:16.604732+00:00",
+    "last_md11_score": 2.5648639491312086,
+    "last_md14_score": 1.5015714952301917,
+    "last_projected_peak_pct_90d": 31.05363848970677,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "PASS"
+  },
   "AVAV|2026-08-24|25100.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
     "first_seen_utc": "2026-08-26T16:44:31.161892+00:00",
     "last_md11_score": 2.8459345946489214,
@@ -1939,6 +1948,15 @@
     "last_md11_score": 2.4609813918181698,
     "last_md14_score": 1.651413010278842,
     "last_projected_peak_pct_90d": 24.598929574461227,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "PASS"
+  },
+  "BA|2026-12-30|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2027-01-01T20:55:16.609949+00:00",
+    "last_md11_score": 2.4630383502190267,
+    "last_md14_score": 1.643143671242953,
+    "last_projected_peak_pct_90d": 23.794194378272184,
     "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "PASS"
@@ -3401,6 +3419,15 @@
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "BUY"
   },
+  "ETN|2026-12-30|73587.68|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2027-01-01T20:55:16.615039+00:00",
+    "last_md11_score": 2.568555811203579,
+    "last_md14_score": 2.0949497381347313,
+    "last_projected_peak_pct_90d": 31.56581134836159,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "BUY"
+  },
   "GD|2026-08-17|6056048.84|4|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
     "first_seen_utc": "2026-08-19T15:10:35.570555+00:00",
     "last_md11_score": 0.960051691733947,
@@ -4144,6 +4171,15 @@
     "last_md11_score": 1.061141642610021,
     "last_md14_score": 1.7605676488907582,
     "last_projected_peak_pct_90d": 7.0061347828738345,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "PASS"
+  },
+  "GD|2026-12-30|22906811.74|4|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2027-01-01T20:55:16.620123+00:00",
+    "last_md11_score": 1.1327030932049176,
+    "last_md14_score": 1.7605669941660573,
+    "last_projected_peak_pct_90d": 7.633856134908941,
     "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "PASS"
@@ -5264,6 +5300,15 @@
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "PASS"
   },
+  "HON|2026-12-30|2493769.06|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2027-01-01T20:55:16.625236+00:00",
+    "last_md11_score": 1.6312944969875869,
+    "last_md14_score": 2.1169894884236227,
+    "last_projected_peak_pct_90d": 17.68750052548436,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "PASS"
+  },
   "IBM|2026-08-17|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
     "first_seen_utc": "2026-08-19T15:10:35.584571+00:00",
     "last_md11_score": 2.1211741831480597,
@@ -5845,6 +5890,15 @@
     "last_md11_score": 1.508233296002655,
     "last_md14_score": 1.511084316970167,
     "last_projected_peak_pct_90d": 17.660272701780332,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "PASS"
+  },
+  "IBM|2026-12-30|39994813.72|4|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2027-01-01T20:55:16.630371+00:00",
+    "last_md11_score": 1.5264362047470672,
+    "last_md14_score": 1.5976868503734964,
+    "last_projected_peak_pct_90d": 17.696311462121372,
     "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "PASS"
@@ -6704,6 +6758,15 @@
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "PASS"
   },
+  "LDOS|2026-12-30|217491.28|2|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2027-01-01T20:55:16.635388+00:00",
+    "last_md11_score": 1.3171552736892214,
+    "last_md14_score": 1.6248046152016764,
+    "last_projected_peak_pct_90d": 24.864331856228297,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "PASS"
+  },
   "LUNR|2026-08-17|3300.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
     "first_seen_utc": "2026-08-19T15:10:35.598104+00:00",
     "last_md11_score": 2.8379716501682157,
@@ -7132,6 +7195,15 @@
     "last_md11_score": 1.7777284089553425,
     "last_md14_score": 1.7176679989358081,
     "last_projected_peak_pct_90d": 17.556329898045288,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "PASS"
+  },
+  "NOC|2026-12-30|0.00|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2027-01-01T20:55:16.640623+00:00",
+    "last_md11_score": 2.5867322953278618,
+    "last_md14_score": 1.7799556130330074,
+    "last_projected_peak_pct_90d": 24.40427942134264,
     "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "PASS"
@@ -7982,6 +8054,15 @@
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "PASS"
   },
+  "PSN|2026-12-30|220946.15|2|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2027-01-01T20:55:16.645778+00:00",
+    "last_md11_score": 1.7611474500436866,
+    "last_md14_score": 2.0166895323401492,
+    "last_projected_peak_pct_90d": 32.42348178838175,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "PASS"
+  },
   "RDW|2026-09-02|109157.60|1|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
     "first_seen_utc": "2026-09-04T13:34:21.693128+00:00",
     "last_md11_score": 3.5953734914253697,
@@ -8338,6 +8419,15 @@
     "last_md11_score": 3.245983249976351,
     "last_md14_score": 2.7058646945948914,
     "last_projected_peak_pct_90d": 97.60700594639135,
+    "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
+    "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
+    "signal": "BUY"
+  },
+  "SATL|2026-12-30|0.00|2|RECON_MD14_PRIMARY_MD11_SECONDARY_V1": {
+    "first_seen_utc": "2027-01-01T20:55:16.650829+00:00",
+    "last_md11_score": 3.3159882881740286,
+    "last_md14_score": 2.719604891584533,
+    "last_projected_peak_pct_90d": 99.05152348987866,
     "model_version": "RECON_MD14_PRIMARY_MD11_SECONDARY_V1",
     "scanner_version": "RECON_LIVE_V4.7_MD14_MD11_STRICT_AWARD_RECIPIENT_MATCH",
     "signal": "BUY"
